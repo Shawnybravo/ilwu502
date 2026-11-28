@@ -71622,6 +71622,68 @@
         },
         "total": 0
       }
+    },
+    {
+      "attributed_shift": "Graveyard",
+      "attribution_is_inferred": true,
+      "board": "H",
+      "crossed_shift_boundary": false,
+      "detected_at": "2026-11-28T16:50:20.627248-07:00",
+      "member_position": "H-16",
+      "movement": -28,
+      "new_pin": "28",
+      "old_pin": "56",
+      "previous_check_at": "2026-11-28T16:45:21.429123-07:00",
+      "shift_breakdown": {
+        "auto_dr": 0,
+        "board_time": "November 28, 2026 @ 2:07 PM",
+        "container_ht": 1,
+        "container_lashers": 24,
+        "containers": 25,
+        "deltaport": 21,
+        "fsd": 3,
+        "gang_jobs": 0,
+        "rated": 24,
+        "ship_count": 3,
+        "ship_jobs": 62,
+        "ship_types": {
+          "AGRI": 1,
+          "CONT": 1,
+          "CONTAINER": 1
+        },
+        "total": 86
+      }
+    },
+    {
+      "attributed_shift": "Graveyard",
+      "attribution_is_inferred": true,
+      "board": "T",
+      "crossed_shift_boundary": false,
+      "detected_at": "2026-11-28T16:50:20.627248-07:00",
+      "member_position": "H-16",
+      "movement": -46,
+      "new_pin": "11",
+      "old_pin": "57",
+      "previous_check_at": "2026-11-28T16:45:21.429123-07:00",
+      "shift_breakdown": {
+        "auto_dr": 0,
+        "board_time": "November 28, 2026 @ 2:07 PM",
+        "container_ht": 1,
+        "container_lashers": 24,
+        "containers": 25,
+        "deltaport": 21,
+        "fsd": 3,
+        "gang_jobs": 0,
+        "rated": 24,
+        "ship_count": 3,
+        "ship_jobs": 62,
+        "ship_types": {
+          "AGRI": 1,
+          "CONT": 1,
+          "CONTAINER": 1
+        },
+        "total": 86
+      }
     }
   ],
   "shift_outcomes": [

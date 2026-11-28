@@ -32015,6 +32015,26 @@
         "CONTAINER": 1
       },
       "total": 82
+    },
+    {
+      "auto_dr": 0,
+      "board_time": "November 28, 2026 @ 2:07 PM",
+      "captured_at": "2026-11-28T21:10:23.776684+00:00",
+      "container_ht": 1,
+      "container_lashers": 24,
+      "containers": 25,
+      "deltaport": 21,
+      "fsd": 3,
+      "gang_jobs": 0,
+      "rated": 24,
+      "ship_count": 3,
+      "ship_jobs": 62,
+      "ship_types": {
+        "AGRI": 1,
+        "CONT": 1,
+        "CONTAINER": 1
+      },
+      "total": 86
     }
   ],
   "board_430": [

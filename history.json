@@ -32337,6 +32337,26 @@
         "CONTAINER": 1
       },
       "total": 40
+    },
+    {
+      "auto_dr": 0,
+      "board_time": "November 29, 2026 @ 11:52 AM",
+      "captured_at": "2026-11-29T18:55:22.349451+00:00",
+      "container_ht": 0,
+      "container_lashers": 0,
+      "containers": 0,
+      "deltaport": 31,
+      "fsd": 14,
+      "gang_jobs": 0,
+      "rated": 45,
+      "ship_count": 3,
+      "ship_jobs": 5,
+      "ship_types": {
+        "AGRI": 1,
+        "CONT": 1,
+        "CONTAINER": 1
+      },
+      "total": 50
     }
   ],
   "board_430": [

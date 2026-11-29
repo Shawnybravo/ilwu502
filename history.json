@@ -69120,6 +69120,28 @@
         "WHICH MEANS, YOU WILL BE CALLED BACK UNITL": 1
       },
       "total": 97
+    },
+    {
+      "auto_dr": 0,
+      "board_time": "November 29, 2026 @ 6:44 AM",
+      "captured_at": "2026-11-29T13:45:23.987903+00:00",
+      "container_ht": 1,
+      "container_lashers": 30,
+      "containers": 31,
+      "deltaport": 14,
+      "fsd": 18,
+      "gang_jobs": 0,
+      "rated": 32,
+      "ship_count": 5,
+      "ship_jobs": 65,
+      "ship_types": {
+        "AGRI": 1,
+        "CONT": 1,
+        "CONTAINER": 1,
+        "STEEL": 1,
+        "WHICH MEANS, YOU WILL BE CALLED BACK UNITL": 1
+      },
+      "total": 97
     }
   ],
   "pin_moves": [
@@ -82299,6 +82321,45 @@
       "t_end": "57",
       "t_moved": false,
       "t_movement": 0,
+      "t_start": "57"
+    },
+    {
+      "any_movement": true,
+      "boundary_change_detected": false,
+      "coverage_confident": true,
+      "date": "2026-11-29",
+      "end_gap_minutes": 4.6,
+      "h_end": "28",
+      "h_moved": true,
+      "h_movement": -28,
+      "h_start": "56",
+      "key": "2026-11-29|Graveyard",
+      "last_observed_at": "2026-11-29T06:40:25.271064-07:00",
+      "shift": "Graveyard",
+      "shift_breakdown": {
+        "auto_dr": 0,
+        "board_time": "November 28, 2026 @ 2:07 PM",
+        "container_ht": 1,
+        "container_lashers": 24,
+        "containers": 25,
+        "deltaport": 21,
+        "fsd": 3,
+        "gang_jobs": 0,
+        "rated": 24,
+        "ship_count": 3,
+        "ship_jobs": 62,
+        "ship_types": {
+          "AGRI": 1,
+          "CONT": 1,
+          "CONTAINER": 1
+        },
+        "total": 86
+      },
+      "start_delay_minutes": 0.4,
+      "started_observing_at": "2026-11-28T16:15:21.373314-07:00",
+      "t_end": "11",
+      "t_moved": true,
+      "t_movement": -46,
       "t_start": "57"
     }
   ],

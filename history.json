@@ -83122,6 +83122,46 @@
       "t_moved": true,
       "t_movement": 45,
       "t_start": "11"
+    },
+    {
+      "any_movement": false,
+      "boundary_change_detected": false,
+      "coverage_confident": true,
+      "date": "2026-11-29",
+      "end_gap_minutes": 4.6,
+      "h_end": "49",
+      "h_moved": false,
+      "h_movement": 0,
+      "h_start": "49",
+      "key": "2026-11-29|4:30",
+      "last_observed_at": "2026-11-29T16:10:22.888876-07:00",
+      "shift": "4:30",
+      "shift_breakdown": {
+        "auto_dr": 56,
+        "board_time": "November 29, 2026 @ 2:40 PM",
+        "container_ht": 4,
+        "container_lashers": 54,
+        "containers": 58,
+        "deltaport": 10,
+        "fsd": 23,
+        "gang_jobs": 59,
+        "rated": 33,
+        "ship_count": 6,
+        "ship_jobs": 79,
+        "ship_types": {
+          "AGRI": 1,
+          "AUTO": 1,
+          "CONTAINER": 3,
+          "STEEL": 1
+        },
+        "total": 171
+      },
+      "start_delay_minutes": 0.4,
+      "started_observing_at": "2026-11-29T15:15:22.404237-07:00",
+      "t_end": "56",
+      "t_moved": false,
+      "t_movement": 0,
+      "t_start": "56"
     }
   ],
   "worked_reports": [

@@ -70596,6 +70596,27 @@
         "WHICH MEANS, YOU WILL BE CALLED BACK UNITL": 1
       },
       "total": 84
+    },
+    {
+      "auto_dr": 0,
+      "board_time": "November 30, 2026 @ 1:57 PM",
+      "captured_at": "2026-11-30T21:00:30.074562+00:00",
+      "container_ht": 0,
+      "container_lashers": 5,
+      "containers": 5,
+      "deltaport": 84,
+      "fsd": 0,
+      "gang_jobs": 0,
+      "rated": 84,
+      "ship_count": 5,
+      "ship_jobs": 15,
+      "ship_types": {
+        "AGRI": 1,
+        "CONT": 1,
+        "CONTAINER": 2,
+        "WHICH MEANS, YOU WILL BE CALLED BACK UNITL": 1
+      },
+      "total": 99
     }
   ],
   "pin_moves": [

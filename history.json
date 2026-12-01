@@ -52757,6 +52757,27 @@
         "STEEL": 2
       },
       "total": 299
+    },
+    {
+      "auto_dr": 57,
+      "board_time": "December 1, 2026 @ 2:41 PM",
+      "captured_at": "2026-12-01T21:45:21.710999+00:00",
+      "container_ht": 4,
+      "container_lashers": 66,
+      "containers": 70,
+      "deltaport": 65,
+      "fsd": 52,
+      "gang_jobs": 68,
+      "rated": 117,
+      "ship_count": 8,
+      "ship_jobs": 114,
+      "ship_types": {
+        "AGRI": 1,
+        "AUTO": 1,
+        "CONTAINER": 4,
+        "STEEL": 2
+      },
+      "total": 299
     }
   ],
   "board_8am": [

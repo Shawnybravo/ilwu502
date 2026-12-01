@@ -70789,6 +70789,29 @@
         "WHICH MEANS, YOU WILL BE CALLED BACK UNITL": 1
       },
       "total": 234
+    },
+    {
+      "auto_dr": 0,
+      "board_time": "November 30, 2026 @ 5:15 PM",
+      "captured_at": "2026-12-01T00:20:21.340058+00:00",
+      "container_ht": 2,
+      "container_lashers": 36,
+      "containers": 38,
+      "deltaport": 22,
+      "fsd": 21,
+      "gang_jobs": 0,
+      "rated": 43,
+      "ship_count": 8,
+      "ship_jobs": 101,
+      "ship_types": {
+        "AGRI": 1,
+        "CONT": 1,
+        "CONT BOATMAN :IVERSON": 1,
+        "CONTAINER": 2,
+        "STEEL": 2,
+        "WHICH MEANS, YOU WILL BE CALLED BACK UNITL": 1
+      },
+      "total": 144
     }
   ],
   "pin_moves": [

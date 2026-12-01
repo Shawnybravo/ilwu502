@@ -73630,6 +73630,74 @@
         },
         "total": 97
       }
+    },
+    {
+      "attributed_shift": "8 AM",
+      "attribution_is_inferred": true,
+      "board": "H",
+      "crossed_shift_boundary": false,
+      "detected_at": "2026-12-01T07:45:33.015095-07:00",
+      "member_position": "H-16",
+      "movement": 45,
+      "new_pin": "94",
+      "old_pin": "49",
+      "previous_check_at": "2026-12-01T07:40:23.859040-07:00",
+      "shift_breakdown": {
+        "auto_dr": 0,
+        "board_time": "November 30, 2026 @ 5:15 PM",
+        "container_ht": 2,
+        "container_lashers": 36,
+        "containers": 38,
+        "deltaport": 22,
+        "fsd": 21,
+        "gang_jobs": 0,
+        "rated": 43,
+        "ship_count": 8,
+        "ship_jobs": 101,
+        "ship_types": {
+          "AGRI": 1,
+          "CONT": 1,
+          "CONT BOATMAN :IVERSON": 1,
+          "CONTAINER": 2,
+          "STEEL": 2,
+          "WHICH MEANS, YOU WILL BE CALLED BACK UNITL": 1
+        },
+        "total": 144
+      }
+    },
+    {
+      "attributed_shift": "8 AM",
+      "attribution_is_inferred": true,
+      "board": "T",
+      "crossed_shift_boundary": false,
+      "detected_at": "2026-12-01T07:45:33.015095-07:00",
+      "member_position": "H-16",
+      "movement": -9,
+      "new_pin": "47",
+      "old_pin": "56",
+      "previous_check_at": "2026-12-01T07:40:23.859040-07:00",
+      "shift_breakdown": {
+        "auto_dr": 0,
+        "board_time": "November 30, 2026 @ 5:15 PM",
+        "container_ht": 2,
+        "container_lashers": 36,
+        "containers": 38,
+        "deltaport": 22,
+        "fsd": 21,
+        "gang_jobs": 0,
+        "rated": 43,
+        "ship_count": 8,
+        "ship_jobs": 101,
+        "ship_types": {
+          "AGRI": 1,
+          "CONT": 1,
+          "CONT BOATMAN :IVERSON": 1,
+          "CONTAINER": 2,
+          "STEEL": 2,
+          "WHICH MEANS, YOU WILL BE CALLED BACK UNITL": 1
+        },
+        "total": 144
+      }
     }
   ],
   "shift_outcomes": [

@@ -72178,6 +72178,27 @@
         "WHICH MEANS, YOU WILL BE CALLED BACK UNITL": 1
       },
       "total": 125
+    },
+    {
+      "auto_dr": 0,
+      "board_time": "December 2, 2026 @ 3:35 PM",
+      "captured_at": "2026-12-02T22:40:21.882477+00:00",
+      "container_ht": 2,
+      "container_lashers": 54,
+      "containers": 56,
+      "deltaport": 67,
+      "fsd": 2,
+      "gang_jobs": 0,
+      "rated": 69,
+      "ship_count": 5,
+      "ship_jobs": 58,
+      "ship_types": {
+        "AGRI": 1,
+        "CONTAINER": 2,
+        "STEEL": 1,
+        "WHICH MEANS, YOU WILL BE CALLED BACK UNITL": 1
+      },
+      "total": 127
     }
   ],
   "pin_moves": [

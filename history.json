@@ -74737,6 +74737,72 @@
         },
         "total": 102
       }
+    },
+    {
+      "attributed_shift": "8 AM",
+      "attribution_is_inferred": true,
+      "board": "H",
+      "crossed_shift_boundary": false,
+      "detected_at": "2026-12-02T07:55:23.545692-07:00",
+      "member_position": "H-16",
+      "movement": -37,
+      "new_pin": "50",
+      "old_pin": "87",
+      "previous_check_at": "2026-12-02T07:25:32.243448-07:00",
+      "shift_breakdown": {
+        "auto_dr": 0,
+        "board_time": "December 1, 2026 @ 5:40 PM",
+        "container_ht": 1,
+        "container_lashers": 12,
+        "containers": 13,
+        "deltaport": 27,
+        "fsd": 23,
+        "gang_jobs": 0,
+        "rated": 50,
+        "ship_count": 6,
+        "ship_jobs": 40,
+        "ship_types": {
+          "AGRI": 1,
+          "CONT": 1,
+          "CONTAINER": 1,
+          "STEEL": 2,
+          "WHICH MEANS, YOU WILL BE CALLED BACK UNITL": 1
+        },
+        "total": 90
+      }
+    },
+    {
+      "attributed_shift": "8 AM",
+      "attribution_is_inferred": true,
+      "board": "T",
+      "crossed_shift_boundary": false,
+      "detected_at": "2026-12-02T07:55:23.545692-07:00",
+      "member_position": "H-16",
+      "movement": 16,
+      "new_pin": "56",
+      "old_pin": "40",
+      "previous_check_at": "2026-12-02T07:25:32.243448-07:00",
+      "shift_breakdown": {
+        "auto_dr": 0,
+        "board_time": "December 1, 2026 @ 5:40 PM",
+        "container_ht": 1,
+        "container_lashers": 12,
+        "containers": 13,
+        "deltaport": 27,
+        "fsd": 23,
+        "gang_jobs": 0,
+        "rated": 50,
+        "ship_count": 6,
+        "ship_jobs": 40,
+        "ship_types": {
+          "AGRI": 1,
+          "CONT": 1,
+          "CONTAINER": 1,
+          "STEEL": 2,
+          "WHICH MEANS, YOU WILL BE CALLED BACK UNITL": 1
+        },
+        "total": 90
+      }
     }
   ],
   "shift_outcomes": [

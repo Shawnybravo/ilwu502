@@ -26178,6 +26178,53 @@
           "status": 1
         }
       ]
+    },
+    {
+      "captured_at": "2026-12-03T22:40:24.845676+00:00",
+      "forecast": [
+        {
+          "date": "Wed Dec 02",
+          "day": "Wed",
+          "quantity": 25,
+          "status": 2
+        },
+        {
+          "date": "Thu Dec 03",
+          "day": "Thu",
+          "quantity": 36,
+          "status": 3
+        },
+        {
+          "date": "Fri Dec 04",
+          "day": "Fri",
+          "quantity": 39,
+          "status": 3
+        },
+        {
+          "date": "Sat Dec 05",
+          "day": "Sat",
+          "quantity": 24,
+          "status": 2
+        },
+        {
+          "date": "Sun Dec 06",
+          "day": "Sun",
+          "quantity": 26,
+          "status": 2
+        },
+        {
+          "date": "Mon Dec 07",
+          "day": "Mon",
+          "quantity": 12,
+          "status": 1
+        },
+        {
+          "date": "Tue Dec 08",
+          "day": "Tue",
+          "quantity": 14,
+          "status": 2
+        }
+      ]
     }
   ],
   "board_1am": [
@@ -72766,6 +72813,27 @@
         "WHICH MEANS, YOU WILL BE CALLED BACK UNITL": 1
       },
       "total": 89
+    },
+    {
+      "auto_dr": 0,
+      "board_time": "December 3, 2026 @ 3:40 PM",
+      "captured_at": "2026-12-03T22:40:24.842455+00:00",
+      "container_ht": 0,
+      "container_lashers": 18,
+      "containers": 18,
+      "deltaport": 54,
+      "fsd": 71,
+      "gang_jobs": 0,
+      "rated": 125,
+      "ship_count": 6,
+      "ship_jobs": 18,
+      "ship_types": {
+        "AGRI": 1,
+        "CONTAINER": 3,
+        "STEEL": 1,
+        "WHICH MEANS, YOU WILL BE CALLED BACK UNITL": 1
+      },
+      "total": 143
     }
   ],
   "pin_moves": [

@@ -54150,6 +54150,26 @@
         "STEEL": 1
       },
       "total": 133
+    },
+    {
+      "auto_dr": 0,
+      "board_time": "December 4, 2026 @ 12:56 PM",
+      "captured_at": "2026-12-04T20:00:29.588410+00:00",
+      "container_ht": 5,
+      "container_lashers": 58,
+      "containers": 63,
+      "deltaport": 95,
+      "fsd": 53,
+      "gang_jobs": 0,
+      "rated": 148,
+      "ship_count": 5,
+      "ship_jobs": 84,
+      "ship_types": {
+        "AGRI": 1,
+        "CONTAINER": 3,
+        "STEEL": 1
+      },
+      "total": 232
     }
   ],
   "board_8am": [

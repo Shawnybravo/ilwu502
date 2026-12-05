@@ -34312,6 +34312,25 @@
         "STEEL": 1
       },
       "total": 53
+    },
+    {
+      "auto_dr": 0,
+      "board_time": "December 5, 2026 @ 5:40 AM",
+      "captured_at": "2026-12-05T12:40:20.442842+00:00",
+      "container_ht": 0,
+      "container_lashers": 0,
+      "containers": 0,
+      "deltaport": 0,
+      "fsd": 0,
+      "gang_jobs": 0,
+      "rated": 0,
+      "ship_count": 3,
+      "ship_jobs": 17,
+      "ship_types": {
+        "CONTAINER": 2,
+        "STEEL": 1
+      },
+      "total": 17
     }
   ],
   "board_430": [
@@ -54323,6 +54342,25 @@
         "STEEL": 1
       },
       "total": 232
+    },
+    {
+      "auto_dr": 0,
+      "board_time": "December 5, 2026 @ 5:38 AM",
+      "captured_at": "2026-12-05T12:40:19.767205+00:00",
+      "container_ht": 0,
+      "container_lashers": 0,
+      "containers": 0,
+      "deltaport": 0,
+      "fsd": 0,
+      "gang_jobs": 0,
+      "rated": 0,
+      "ship_count": 3,
+      "ship_jobs": 16,
+      "ship_types": {
+        "CONTAINER": 2,
+        "STEEL": 1
+      },
+      "total": 16
     }
   ],
   "board_8am": [

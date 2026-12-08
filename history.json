@@ -27494,6 +27494,53 @@
           "status": 1
         }
       ]
+    },
+    {
+      "captured_at": "2026-12-08T13:10:23.804891+00:00",
+      "forecast": [
+        {
+          "date": "Mon Dec 07",
+          "day": "Mon",
+          "quantity": 14,
+          "status": 2
+        },
+        {
+          "date": "Tue Dec 08",
+          "day": "Tue",
+          "quantity": 36,
+          "status": 3
+        },
+        {
+          "date": "Wed Dec 09",
+          "day": "Wed",
+          "quantity": 33,
+          "status": 3
+        },
+        {
+          "date": "Thu Dec 10",
+          "day": "Thu",
+          "quantity": 28,
+          "status": 2
+        },
+        {
+          "date": "Fri Dec 11",
+          "day": "Fri",
+          "quantity": 29,
+          "status": 3
+        },
+        {
+          "date": "Sat Dec 12",
+          "day": "Sat",
+          "quantity": 11,
+          "status": 1
+        },
+        {
+          "date": "Sun Dec 13",
+          "day": "Sun",
+          "quantity": 10,
+          "status": 1
+        }
+      ]
     }
   ],
   "board_1am": [

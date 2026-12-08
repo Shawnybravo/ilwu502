@@ -27588,6 +27588,53 @@
           "status": 1
         }
       ]
+    },
+    {
+      "captured_at": "2026-12-08T18:35:19.860664+00:00",
+      "forecast": [
+        {
+          "date": "Mon Dec 07",
+          "day": "Mon",
+          "quantity": 14,
+          "status": 2
+        },
+        {
+          "date": "Tue Dec 08",
+          "day": "Tue",
+          "quantity": 36,
+          "status": 3
+        },
+        {
+          "date": "Wed Dec 09",
+          "day": "Wed",
+          "quantity": 35,
+          "status": 3
+        },
+        {
+          "date": "Thu Dec 10",
+          "day": "Thu",
+          "quantity": 28,
+          "status": 2
+        },
+        {
+          "date": "Fri Dec 11",
+          "day": "Fri",
+          "quantity": 34,
+          "status": 3
+        },
+        {
+          "date": "Sat Dec 12",
+          "day": "Sat",
+          "quantity": 26,
+          "status": 2
+        },
+        {
+          "date": "Sun Dec 13",
+          "day": "Sun",
+          "quantity": 10,
+          "status": 1
+        }
+      ]
     }
   ],
   "board_1am": [
@@ -35523,6 +35570,26 @@
         "MEMBERS SIGN UP 2027 AND CASUAL SIGN UP 2027 (TRAINING PAGE)": 1
       },
       "total": 0
+    },
+    {
+      "auto_dr": 0,
+      "board_time": "December 8, 2026 @ 11:34 AM",
+      "captured_at": "2026-12-08T18:35:19.860149+00:00",
+      "container_ht": 3,
+      "container_lashers": 42,
+      "containers": 45,
+      "deltaport": 10,
+      "fsd": 0,
+      "gang_jobs": 0,
+      "rated": 10,
+      "ship_count": 5,
+      "ship_jobs": 45,
+      "ship_types": {
+        "AGRI": 1,
+        "CONTAINER": 3,
+        "MEMBERS SIGN UP 2027 AND CASUAL SIGN UP 2027 (TRAINING PAGE)": 1
+      },
+      "total": 55
     }
   ],
   "board_430": [
@@ -56352,6 +56419,28 @@
         "STEEL": 1
       },
       "total": 59
+    },
+    {
+      "auto_dr": 0,
+      "board_time": "December 8, 2026 @ 11:35 AM",
+      "captured_at": "2026-12-08T18:35:19.133755+00:00",
+      "container_ht": 3,
+      "container_lashers": 54,
+      "containers": 57,
+      "deltaport": 48,
+      "fsd": 0,
+      "gang_jobs": 52,
+      "rated": 48,
+      "ship_count": 6,
+      "ship_jobs": 64,
+      "ship_types": {
+        "AGRI": 1,
+        "AUTO": 1,
+        "CONTAINER": 2,
+        "MEMBERS SIGN UP 2027 AND CASUALS SIGN UP 2027 (TRAINING PAGE)": 1,
+        "STEEL": 1
+      },
+      "total": 164
     }
   ],
   "board_8am": [

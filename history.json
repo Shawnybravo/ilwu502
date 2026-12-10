@@ -36536,6 +36536,26 @@
         "MEMBERS SIGN UP 2027 AND CASUAL SIGN UP 2027 (TRAINING PAGE)": 1
       },
       "total": 1
+    },
+    {
+      "auto_dr": 0,
+      "board_time": "December 10, 2026 @ 11:13 AM",
+      "captured_at": "2026-12-10T18:15:26.769941+00:00",
+      "container_ht": 0,
+      "container_lashers": 0,
+      "containers": 0,
+      "deltaport": 0,
+      "fsd": 0,
+      "gang_jobs": 1,
+      "rated": 0,
+      "ship_count": 4,
+      "ship_jobs": 0,
+      "ship_types": {
+        "AGRI": 1,
+        "CONTAINER": 2,
+        "MEMBERS SIGN UP 2027 AND CASUAL SIGN UP 2027 (TRAINING PAGE)": 1
+      },
+      "total": 1
     }
   ],
   "board_430": [
@@ -57672,6 +57692,28 @@
         "STEEL": 1
       },
       "total": 1
+    },
+    {
+      "auto_dr": 0,
+      "board_time": "December 10, 2026 @ 11:13 AM",
+      "captured_at": "2026-12-10T18:15:23.549697+00:00",
+      "container_ht": 0,
+      "container_lashers": 0,
+      "containers": 0,
+      "deltaport": 0,
+      "fsd": 1,
+      "gang_jobs": 0,
+      "rated": 1,
+      "ship_count": 6,
+      "ship_jobs": 0,
+      "ship_types": {
+        "AGRI": 1,
+        "AUTO": 1,
+        "CONTAINER": 2,
+        "MEMBERS SIGN UP 2027 AND CASUALS SIGN UP 2027 (TRAINING PAGE)": 1,
+        "STEEL": 1
+      },
+      "total": 1
     }
   ],
   "board_8am": [
@@ -77908,6 +77950,28 @@
       "auto_dr": 0,
       "board_time": "December 9, 2026 @ 3:10 PM",
       "captured_at": "2026-12-09T22:15:23.084343+00:00",
+      "container_ht": 1,
+      "container_lashers": 18,
+      "containers": 19,
+      "deltaport": 29,
+      "fsd": 46,
+      "gang_jobs": 0,
+      "rated": 75,
+      "ship_count": 5,
+      "ship_jobs": 19,
+      "ship_types": {
+        "AGRI": 1,
+        "CONTAINER": 1,
+        "MEMBERS SIGN UP 2027 AND CASUAL SIGN UP 2027 (TRAINING SIGN UP)": 1,
+        "STEEL": 1,
+        "WHICH MEANS, YOU WILL BE CALLED BACK UNITL": 1
+      },
+      "total": 94
+    },
+    {
+      "auto_dr": 0,
+      "board_time": "December 10, 2026 @ 11:12 AM",
+      "captured_at": "2026-12-10T18:15:26.767688+00:00",
       "container_ht": 1,
       "container_lashers": 18,
       "containers": 19,

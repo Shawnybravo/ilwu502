@@ -28857,6 +28857,53 @@
           "status": 3
         }
       ]
+    },
+    {
+      "captured_at": "2026-12-11T18:20:24.434996+00:00",
+      "forecast": [
+        {
+          "date": "Thu Dec 10",
+          "day": "Thu",
+          "quantity": 25,
+          "status": 2
+        },
+        {
+          "date": "Fri Dec 11",
+          "day": "Fri",
+          "quantity": 34,
+          "status": 3
+        },
+        {
+          "date": "Sat Dec 12",
+          "day": "Sat",
+          "quantity": 29,
+          "status": 3
+        },
+        {
+          "date": "Sun Dec 13",
+          "day": "Sun",
+          "quantity": 40,
+          "status": 3
+        },
+        {
+          "date": "Mon Dec 14",
+          "day": "Mon",
+          "quantity": 29,
+          "status": 3
+        },
+        {
+          "date": "Tue Dec 15",
+          "day": "Tue",
+          "quantity": 31,
+          "status": 3
+        },
+        {
+          "date": "Wed Dec 16",
+          "day": "Wed",
+          "quantity": 32,
+          "status": 3
+        }
+      ]
     }
   ],
   "board_1am": [

@@ -37495,6 +37495,26 @@
         "MEMBERS SIGN UP 2027 AND CASUAL SIGN UP 2027 (TRAINING PAGE)": 1
       },
       "total": 0
+    },
+    {
+      "auto_dr": 0,
+      "board_time": "December 12, 2026 @ 12:17 PM",
+      "captured_at": "2026-12-12T19:20:19.762841+00:00",
+      "container_ht": 3,
+      "container_lashers": 48,
+      "containers": 51,
+      "deltaport": 9,
+      "fsd": 3,
+      "gang_jobs": 0,
+      "rated": 12,
+      "ship_count": 4,
+      "ship_jobs": 55,
+      "ship_types": {
+        "AGRI": 1,
+        "CONTAINER": 2,
+        "MEMBERS SIGN UP 2027 AND CASUAL SIGN UP 2027 (TRAINING PAGE)": 1
+      },
+      "total": 67
     }
   ],
   "board_430": [

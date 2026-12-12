@@ -59046,6 +59046,27 @@
         "STEEL": 2
       },
       "total": 166
+    },
+    {
+      "auto_dr": 0,
+      "board_time": "December 12, 2026 @ 12:39 PM",
+      "captured_at": "2026-12-12T19:40:22.232640+00:00",
+      "container_ht": 2,
+      "container_lashers": 52,
+      "containers": 54,
+      "deltaport": 36,
+      "fsd": 36,
+      "gang_jobs": 0,
+      "rated": 72,
+      "ship_count": 6,
+      "ship_jobs": 93,
+      "ship_types": {
+        "AGRI": 1,
+        "CONTAINER": 2,
+        "MEMBERS SIGN UP 2027 AND CASUALS SIGN UP 2027 (TRAINING PAGE)": 1,
+        "STEEL": 2
+      },
+      "total": 165
     }
   ],
   "board_8am": [

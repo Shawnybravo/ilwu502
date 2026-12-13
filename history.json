@@ -83286,6 +83286,40 @@
         },
         "total": 3
       }
+    },
+    {
+      "attributed_shift": "8 AM",
+      "attribution_is_inferred": true,
+      "board": "T",
+      "crossed_shift_boundary": false,
+      "detected_at": "2026-12-13T07:35:18.212622-07:00",
+      "member_position": "H-16",
+      "movement": -6,
+      "new_pin": "49",
+      "old_pin": "55",
+      "previous_check_at": "2026-12-13T07:30:25.717043-07:00",
+      "shift_breakdown": {
+        "auto_dr": 0,
+        "board_time": "December 12, 2026 @ 5:25 PM",
+        "container_ht": 1,
+        "container_lashers": 18,
+        "containers": 19,
+        "deltaport": 23,
+        "fsd": 42,
+        "gang_jobs": 0,
+        "rated": 65,
+        "ship_count": 7,
+        "ship_jobs": 57,
+        "ship_types": {
+          "AGRI": 1,
+          "CANS": 1,
+          "CONTAINER": 1,
+          "MEMBERS SIGN UP 2027 AND CASUAL SIGN UP 2027 (TRAINING SIGN UP)": 1,
+          "STEEL": 2,
+          "WHICH MEANS, YOU WILL BE CALLED BACK UNITL": 1
+        },
+        "total": 122
+      }
     }
   ],
   "shift_outcomes": [

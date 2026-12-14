@@ -29750,6 +29750,53 @@
           "status": 1
         }
       ]
+    },
+    {
+      "captured_at": "2026-12-14T17:20:29.304568+00:00",
+      "forecast": [
+        {
+          "date": "Sun Dec 13",
+          "day": "Sun",
+          "quantity": 31,
+          "status": 3
+        },
+        {
+          "date": "Mon Dec 14",
+          "day": "Mon",
+          "quantity": 30,
+          "status": 3
+        },
+        {
+          "date": "Tue Dec 15",
+          "day": "Tue",
+          "quantity": 32,
+          "status": 3
+        },
+        {
+          "date": "Wed Dec 16",
+          "day": "Wed",
+          "quantity": 36,
+          "status": 3
+        },
+        {
+          "date": "Thu Dec 17",
+          "day": "Thu",
+          "quantity": 14,
+          "status": 2
+        },
+        {
+          "date": "Fri Dec 18",
+          "day": "Fri",
+          "quantity": 13,
+          "status": 2
+        },
+        {
+          "date": "Sat Dec 19",
+          "day": "Sat",
+          "quantity": 8,
+          "status": 1
+        }
+      ]
     }
   ],
   "board_1am": [
@@ -60037,6 +60084,28 @@
         "STEEL": 2
       },
       "total": 85
+    },
+    {
+      "auto_dr": 42,
+      "board_time": "December 14, 2026 @ 10:19 AM",
+      "captured_at": "2026-12-14T17:20:28.670524+00:00",
+      "container_ht": 0,
+      "container_lashers": 0,
+      "containers": 0,
+      "deltaport": 0,
+      "fsd": 0,
+      "gang_jobs": 45,
+      "rated": 0,
+      "ship_count": 7,
+      "ship_jobs": 8,
+      "ship_types": {
+        "AGRI": 1,
+        "AUTO": 1,
+        "CONTAINER": 2,
+        "MEMBERS SIGN UP 2027 AND CASUALS SIGN UP 2027 (TRAINING PAGE)": 1,
+        "STEEL": 2
+      },
+      "total": 53
     }
   ],
   "board_8am": [

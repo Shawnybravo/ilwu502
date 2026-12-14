@@ -84093,6 +84093,37 @@
         },
         "total": 122
       }
+    },
+    {
+      "attributed_shift": "Graveyard",
+      "attribution_is_inferred": true,
+      "board": "T",
+      "crossed_shift_boundary": false,
+      "detected_at": "2026-12-13T17:00:27.966473-07:00",
+      "member_position": "H-16",
+      "movement": -41,
+      "new_pin": "8",
+      "old_pin": "49",
+      "previous_check_at": "2026-12-13T16:55:22.720082-07:00",
+      "shift_breakdown": {
+        "auto_dr": 0,
+        "board_time": "December 13, 2026 @ 12:50 PM",
+        "container_ht": 3,
+        "container_lashers": 54,
+        "containers": 57,
+        "deltaport": 88,
+        "fsd": 0,
+        "gang_jobs": 0,
+        "rated": 88,
+        "ship_count": 4,
+        "ship_jobs": 61,
+        "ship_types": {
+          "AGRI": 1,
+          "CONTAINER": 2,
+          "MEMBERS SIGN UP 2027 AND CASUAL SIGN UP 2027 (TRAINING PAGE)": 1
+        },
+        "total": 149
+      }
     }
   ],
   "shift_outcomes": [

@@ -38045,6 +38045,26 @@
         "MEMBERS SIGN UP 2027 AND CASUAL SIGN UP 2027 (TRAINING PAGE)": 1
       },
       "total": 149
+    },
+    {
+      "auto_dr": 0,
+      "board_time": "December 14, 2026 @ 7:53 AM",
+      "captured_at": "2026-12-14T14:55:20.589488+00:00",
+      "container_ht": 0,
+      "container_lashers": 0,
+      "containers": 0,
+      "deltaport": 0,
+      "fsd": 0,
+      "gang_jobs": 0,
+      "rated": 0,
+      "ship_count": 4,
+      "ship_jobs": 0,
+      "ship_types": {
+        "AGRI": 1,
+        "CONTAINER": 2,
+        "MEMBERS SIGN UP 2027 AND CASUAL SIGN UP 2027 (TRAINING PAGE)": 1
+      },
+      "total": 0
     }
   ],
   "board_430": [
@@ -59912,6 +59932,27 @@
         "STEEL": 2
       },
       "total": 210
+    },
+    {
+      "auto_dr": 0,
+      "board_time": "December 14, 2026 @ 7:52 AM",
+      "captured_at": "2026-12-14T14:55:19.656455+00:00",
+      "container_ht": 3,
+      "container_lashers": 48,
+      "containers": 51,
+      "deltaport": 0,
+      "fsd": 0,
+      "gang_jobs": 0,
+      "rated": 0,
+      "ship_count": 6,
+      "ship_jobs": 85,
+      "ship_types": {
+        "AGRI": 1,
+        "CONTAINER": 2,
+        "MEMBERS SIGN UP 2027 AND CASUALS SIGN UP 2027 (TRAINING PAGE)": 1,
+        "STEEL": 2
+      },
+      "total": 85
     }
   ],
   "board_8am": [
@@ -81052,6 +81093,28 @@
         "WHICH MEANS, YOU WILL BE CALLED BACK UNITL": 1
       },
       "total": 144
+    },
+    {
+      "auto_dr": 0,
+      "board_time": "December 14, 2026 @ 7:51 AM",
+      "captured_at": "2026-12-14T14:55:20.588088+00:00",
+      "container_ht": 0,
+      "container_lashers": 0,
+      "containers": 0,
+      "deltaport": 0,
+      "fsd": 0,
+      "gang_jobs": 0,
+      "rated": 0,
+      "ship_count": 6,
+      "ship_jobs": 0,
+      "ship_types": {
+        "AGRI": 1,
+        "CONTAINER": 1,
+        "MEMBERS SIGN UP 2027 AND CASUAL SIGN UP 2027 (TRAINING SIGN UP)": 1,
+        "STEEL": 2,
+        "WHICH MEANS, YOU WILL BE CALLED BACK UNITL": 1
+      },
+      "total": 0
     }
   ],
   "pin_moves": [

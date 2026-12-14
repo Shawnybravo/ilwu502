@@ -38253,6 +38253,26 @@
         "MEMBERS SIGN UP 2027 AND CASUAL SIGN UP 2027 (TRAINING PAGE)": 1
       },
       "total": 0
+    },
+    {
+      "auto_dr": 0,
+      "board_time": "December 14, 2026 @ 11:57 AM",
+      "captured_at": "2026-12-14T19:00:27.857251+00:00",
+      "container_ht": 3,
+      "container_lashers": 54,
+      "containers": 57,
+      "deltaport": 17,
+      "fsd": 0,
+      "gang_jobs": 0,
+      "rated": 17,
+      "ship_count": 5,
+      "ship_jobs": 57,
+      "ship_types": {
+        "AGRI": 1,
+        "CONTAINER": 3,
+        "MEMBERS SIGN UP 2027 AND CASUAL SIGN UP 2027 (TRAINING PAGE)": 1
+      },
+      "total": 74
     }
   ],
   "board_430": [
@@ -60269,6 +60289,28 @@
         "STEEL": 2
       },
       "total": 162
+    },
+    {
+      "auto_dr": 42,
+      "board_time": "December 14, 2026 @ 11:57 AM",
+      "captured_at": "2026-12-14T19:00:27.192653+00:00",
+      "container_ht": 4,
+      "container_lashers": 54,
+      "containers": 58,
+      "deltaport": 52,
+      "fsd": 0,
+      "gang_jobs": 45,
+      "rated": 52,
+      "ship_count": 8,
+      "ship_jobs": 66,
+      "ship_types": {
+        "AGRI": 1,
+        "AUTO": 1,
+        "CONTAINER": 3,
+        "MEMBERS SIGN UP 2027 AND CASUALS SIGN UP 2027 (TRAINING PAGE)": 1,
+        "STEEL": 2
+      },
+      "total": 163
     }
   ],
   "board_8am": [

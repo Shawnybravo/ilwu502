@@ -60605,6 +60605,29 @@
         "STEEL": 1
       },
       "total": 278
+    },
+    {
+      "auto_dr": 42,
+      "board_time": "December 14, 2026 @ 1:37 PM",
+      "captured_at": "2026-12-14T20:40:22.256528+00:00",
+      "container_ht": 6,
+      "container_lashers": 66,
+      "containers": 72,
+      "deltaport": 52,
+      "fsd": 37,
+      "gang_jobs": 45,
+      "rated": 89,
+      "ship_count": 9,
+      "ship_jobs": 144,
+      "ship_types": {
+        "AGRI": 1,
+        "AUTO": 1,
+        "CONTAINER": 4,
+        "LOTS OF DOOR PRIZES TO GIVE AWAY": 1,
+        "MEMBERS SIGN UP 2027 AND CASUALS SIGN UP 2027 (TRAINING PAGE)": 1,
+        "STEEL": 1
+      },
+      "total": 278
     }
   ],
   "board_8am": [

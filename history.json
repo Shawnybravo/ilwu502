@@ -81857,6 +81857,29 @@
         "WHICH MEANS, YOU WILL BE CALLED BACK UNITL": 1
       },
       "total": 60
+    },
+    {
+      "auto_dr": 0,
+      "board_time": "December 14, 2026 @ 3:11 PM",
+      "captured_at": "2026-12-14T22:15:29.734923+00:00",
+      "container_ht": 3,
+      "container_lashers": 54,
+      "containers": 57,
+      "deltaport": 54,
+      "fsd": 0,
+      "gang_jobs": 0,
+      "rated": 54,
+      "ship_count": 9,
+      "ship_jobs": 117,
+      "ship_types": {
+        "AGRI": 1,
+        "CONTAINER": 3,
+        "LOTS OF DOOR PRIZES TO GIVE AWAY": 1,
+        "MEMBERS SIGN UP 2027 AND CASUAL SIGN UP 2027 (TRAINING SIGN UP)": 1,
+        "STEEL": 2,
+        "WHICH MEANS, YOU WILL BE CALLED BACK UNITL": 1
+      },
+      "total": 171
     }
   ],
   "pin_moves": [
@@ -97424,6 +97447,48 @@
       "t_moved": true,
       "t_movement": -41,
       "t_start": "49"
+    },
+    {
+      "any_movement": false,
+      "boundary_change_detected": false,
+      "coverage_confident": true,
+      "date": "2026-12-14",
+      "end_gap_minutes": 4.6,
+      "h_end": "28",
+      "h_moved": false,
+      "h_movement": 0,
+      "h_start": "28",
+      "key": "2026-12-14|8 AM",
+      "last_observed_at": "2026-12-14T15:10:21.979092-07:00",
+      "shift": "8 AM",
+      "shift_breakdown": {
+        "auto_dr": 0,
+        "board_time": "December 14, 2026 @ 3:11 PM",
+        "container_ht": 3,
+        "container_lashers": 54,
+        "containers": 57,
+        "deltaport": 54,
+        "fsd": 0,
+        "gang_jobs": 0,
+        "rated": 54,
+        "ship_count": 9,
+        "ship_jobs": 117,
+        "ship_types": {
+          "AGRI": 1,
+          "CONTAINER": 3,
+          "LOTS OF DOOR PRIZES TO GIVE AWAY": 1,
+          "MEMBERS SIGN UP 2027 AND CASUAL SIGN UP 2027 (TRAINING SIGN UP)": 1,
+          "STEEL": 2,
+          "WHICH MEANS, YOU WILL BE CALLED BACK UNITL": 1
+        },
+        "total": 171
+      },
+      "start_delay_minutes": 0.4,
+      "started_observing_at": "2026-12-14T06:45:22.621727-07:00",
+      "t_end": "8",
+      "t_moved": false,
+      "t_movement": 0,
+      "t_start": "8"
     }
   ],
   "worked_reports": [

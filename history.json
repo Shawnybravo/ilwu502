@@ -38797,6 +38797,28 @@
         "MEMBERS SIGN UP 2027 AND CASUAL SIGN UP 2027 (TRAINING PAGE)": 1
       },
       "total": 157
+    },
+    {
+      "auto_dr": 0,
+      "board_time": "December 15, 2026 @ 1:02 PM",
+      "captured_at": "2026-12-15T20:05:21.399634+00:00",
+      "container_ht": 6,
+      "container_lashers": 60,
+      "containers": 66,
+      "deltaport": 15,
+      "fsd": 3,
+      "gang_jobs": 0,
+      "rated": 18,
+      "ship_count": 8,
+      "ship_jobs": 139,
+      "ship_types": {
+        "53 ' CONT BOATMAN : CUMOSKEY": 1,
+        "AGRI": 1,
+        "CONTAINER": 4,
+        "LOTS OF DOOR PRIZES TO GIVE AWAY": 1,
+        "MEMBERS SIGN UP 2027 AND CASUAL SIGN UP 2027 (TRAINING PAGE)": 1
+      },
+      "total": 157
     }
   ],
   "board_430": [

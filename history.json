@@ -61242,6 +61242,28 @@
         "MEMBERS SIGN UP 2027 AND CASUALS SIGN UP 2027 (TRAINING PAGE)": 1
       },
       "total": 218
+    },
+    {
+      "auto_dr": 0,
+      "board_time": "December 15, 2026 @ 1:19 PM",
+      "captured_at": "2026-12-15T20:20:24.574782+00:00",
+      "container_ht": 5,
+      "container_lashers": 66,
+      "containers": 71,
+      "deltaport": 31,
+      "fsd": 41,
+      "gang_jobs": 0,
+      "rated": 72,
+      "ship_count": 8,
+      "ship_jobs": 146,
+      "ship_types": {
+        "53 ' CONT BOATMAN : DODD": 1,
+        "AGRI": 1,
+        "CONTAINER": 4,
+        "LOTS OF DOOR PRIZES TO GIVE AWAY": 1,
+        "MEMBERS SIGN UP 2027 AND CASUALS SIGN UP 2027 (TRAINING PAGE)": 1
+      },
+      "total": 218
     }
   ],
   "board_8am": [

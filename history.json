@@ -38707,6 +38707,27 @@
         "MEMBERS SIGN UP 2027 AND CASUAL SIGN UP 2027 (TRAINING PAGE)": 1
       },
       "total": 60
+    },
+    {
+      "auto_dr": 0,
+      "board_time": "December 15, 2026 @ 11:50 AM",
+      "captured_at": "2026-12-15T18:50:22.285361+00:00",
+      "container_ht": 6,
+      "container_lashers": 54,
+      "containers": 60,
+      "deltaport": 15,
+      "fsd": 0,
+      "gang_jobs": 0,
+      "rated": 15,
+      "ship_count": 7,
+      "ship_jobs": 120,
+      "ship_types": {
+        "AGRI": 1,
+        "CONTAINER": 4,
+        "LOTS OF DOOR PRIZES TO GIVE AWAY": 1,
+        "MEMBERS SIGN UP 2027 AND CASUAL SIGN UP 2027 (TRAINING PAGE)": 1
+      },
+      "total": 135
     }
   ],
   "board_430": [

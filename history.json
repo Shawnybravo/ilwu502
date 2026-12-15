@@ -60972,6 +60972,28 @@
         "STEEL": 1
       },
       "total": 149
+    },
+    {
+      "auto_dr": 0,
+      "board_time": "December 15, 2026 @ 11:53 AM",
+      "captured_at": "2026-12-15T18:55:20.378348+00:00",
+      "container_ht": 4,
+      "container_lashers": 54,
+      "containers": 58,
+      "deltaport": 31,
+      "fsd": 0,
+      "gang_jobs": 0,
+      "rated": 31,
+      "ship_count": 8,
+      "ship_jobs": 118,
+      "ship_types": {
+        "AGRI": 1,
+        "CONTAINER": 4,
+        "LOTS OF DOOR PRIZES TO GIVE AWAY": 1,
+        "MEMBERS SIGN UP 2027 AND CASUALS SIGN UP 2027 (TRAINING PAGE)": 1,
+        "STEEL": 1
+      },
+      "total": 149
     }
   ],
   "board_8am": [
@@ -82344,6 +82366,29 @@
       "auto_dr": 0,
       "board_time": "December 15, 2026 @ 7:34 AM",
       "captured_at": "2026-12-15T14:35:18.519280+00:00",
+      "container_ht": 0,
+      "container_lashers": 0,
+      "containers": 0,
+      "deltaport": 0,
+      "fsd": 0,
+      "gang_jobs": 0,
+      "rated": 0,
+      "ship_count": 9,
+      "ship_jobs": 60,
+      "ship_types": {
+        "AGRI": 1,
+        "CONTAINER": 4,
+        "LOTS OF DOOR PRIZES TO GIVE AWAY": 1,
+        "MEMBERS SIGN UP 2027 AND CASUAL SIGN UP 2027 (TRAINING SIGN UP)": 1,
+        "STEEL": 1,
+        "WHICH MEANS, YOU WILL BE CALLED BACK UNITL": 1
+      },
+      "total": 60
+    },
+    {
+      "auto_dr": 0,
+      "board_time": "December 15, 2026 @ 11:51 AM",
+      "captured_at": "2026-12-15T18:55:21.084331+00:00",
       "container_ht": 0,
       "container_lashers": 0,
       "containers": 0,

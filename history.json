@@ -83720,6 +83720,28 @@
         "WHICH MEANS, YOU WILL BE CALLED BACK UNITL": 1
       },
       "total": 99
+    },
+    {
+      "auto_dr": 0,
+      "board_time": "December 16, 2026 @ 3:01 PM",
+      "captured_at": "2026-12-16T22:05:29.177328+00:00",
+      "container_ht": 0,
+      "container_lashers": 0,
+      "containers": 0,
+      "deltaport": 37,
+      "fsd": 3,
+      "gang_jobs": 0,
+      "rated": 40,
+      "ship_count": 6,
+      "ship_jobs": 60,
+      "ship_types": {
+        "AGRI": 1,
+        "LOTS OF DOOR PRIZES TO GIVE AWAY": 1,
+        "MEMBERS SIGN UP 2027 AND CASUAL SIGN UP 2027 (TRAINING SIGN UP)": 1,
+        "STEEL": 2,
+        "WHICH MEANS, YOU WILL BE CALLED BACK UNITL": 1
+      },
+      "total": 100
     }
   ],
   "pin_moves": [

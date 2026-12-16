@@ -99557,6 +99557,47 @@
       "t_moved": false,
       "t_movement": 0,
       "t_start": "8"
+    },
+    {
+      "any_movement": false,
+      "boundary_change_detected": false,
+      "coverage_confident": true,
+      "date": "2026-12-16",
+      "end_gap_minutes": 4.6,
+      "h_end": "28",
+      "h_moved": false,
+      "h_movement": 0,
+      "h_start": "28",
+      "key": "2026-12-16|8 AM",
+      "last_observed_at": "2026-12-16T15:10:22.888217-07:00",
+      "shift": "8 AM",
+      "shift_breakdown": {
+        "auto_dr": 0,
+        "board_time": "December 16, 2026 @ 3:01 PM",
+        "container_ht": 0,
+        "container_lashers": 0,
+        "containers": 0,
+        "deltaport": 37,
+        "fsd": 3,
+        "gang_jobs": 0,
+        "rated": 40,
+        "ship_count": 6,
+        "ship_jobs": 60,
+        "ship_types": {
+          "AGRI": 1,
+          "LOTS OF DOOR PRIZES TO GIVE AWAY": 1,
+          "MEMBERS SIGN UP 2027 AND CASUAL SIGN UP 2027 (TRAINING SIGN UP)": 1,
+          "STEEL": 2,
+          "WHICH MEANS, YOU WILL BE CALLED BACK UNITL": 1
+        },
+        "total": 100
+      },
+      "start_delay_minutes": 0.3,
+      "started_observing_at": "2026-12-16T06:45:20.784547-07:00",
+      "t_end": "8",
+      "t_moved": false,
+      "t_movement": 0,
+      "t_start": "8"
     }
   ],
   "worked_reports": [

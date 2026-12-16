@@ -39141,6 +39141,27 @@
         "MEMBERS SIGN UP 2027 AND CASUAL SIGN UP 2027 (TRAINING PAGE)": 1
       },
       "total": 60
+    },
+    {
+      "auto_dr": 0,
+      "board_time": "December 16, 2026 @ 12:03 PM",
+      "captured_at": "2026-12-16T19:05:23.872758+00:00",
+      "container_ht": 2,
+      "container_lashers": 48,
+      "containers": 50,
+      "deltaport": 24,
+      "fsd": 0,
+      "gang_jobs": 0,
+      "rated": 24,
+      "ship_count": 6,
+      "ship_jobs": 110,
+      "ship_types": {
+        "AGRI": 1,
+        "CONTAINER": 3,
+        "LOTS OF DOOR PRIZES TO GIVE AWAY": 1,
+        "MEMBERS SIGN UP 2027 AND CASUAL SIGN UP 2027 (TRAINING PAGE)": 1
+      },
+      "total": 134
     }
   ],
   "board_430": [
@@ -61668,6 +61689,28 @@
         "MEMBERS SIGN UP 2027 AND CASUALS SIGN UP 2027 (TRAINING PAGE)": 1
       },
       "total": 121
+    },
+    {
+      "auto_dr": 48,
+      "board_time": "December 16, 2026 @ 12:01 PM",
+      "captured_at": "2026-12-16T19:05:23.152583+00:00",
+      "container_ht": 4,
+      "container_lashers": 54,
+      "containers": 58,
+      "deltaport": 94,
+      "fsd": 0,
+      "gang_jobs": 51,
+      "rated": 94,
+      "ship_count": 8,
+      "ship_jobs": 128,
+      "ship_types": {
+        "AGRI": 1,
+        "AUTO": 1,
+        "CONTAINER": 4,
+        "LOTS OF DOOR PRIZES TO GIVE AWAY": 1,
+        "MEMBERS SIGN UP 2027 AND CASUALS SIGN UP 2027 (TRAINING PAGE)": 1
+      },
+      "total": 273
     }
   ],
   "board_8am": [

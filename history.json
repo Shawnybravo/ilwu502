@@ -99847,6 +99847,46 @@
       "t_moved": false,
       "t_movement": 0,
       "t_start": "8"
+    },
+    {
+      "any_movement": false,
+      "boundary_change_detected": false,
+      "coverage_confident": true,
+      "date": "2026-12-17",
+      "end_gap_minutes": 4.5,
+      "h_end": "28",
+      "h_moved": false,
+      "h_movement": 0,
+      "h_start": "28",
+      "key": "2026-12-17|Graveyard",
+      "last_observed_at": "2026-12-17T06:40:29.561175-07:00",
+      "shift": "Graveyard",
+      "shift_breakdown": {
+        "auto_dr": 0,
+        "board_time": "December 16, 2026 @ 5:09 PM",
+        "container_ht": 2,
+        "container_lashers": 48,
+        "containers": 50,
+        "deltaport": 24,
+        "fsd": 1,
+        "gang_jobs": 3,
+        "rated": 25,
+        "ship_count": 5,
+        "ship_jobs": 111,
+        "ship_types": {
+          "AGRI": 1,
+          "CONTAINER": 2,
+          "LOTS OF DOOR PRIZES TO GIVE AWAY": 1,
+          "MEMBERS SIGN UP 2027 AND CASUAL SIGN UP 2027 (TRAINING PAGE)": 1
+        },
+        "total": 139
+      },
+      "start_delay_minutes": 0.5,
+      "started_observing_at": "2026-12-16T16:15:29.337258-07:00",
+      "t_end": "8",
+      "t_moved": false,
+      "t_movement": 0,
+      "t_start": "8"
     }
   ],
   "worked_reports": [

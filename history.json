@@ -100789,6 +100789,47 @@
       "t_moved": false,
       "t_movement": 0,
       "t_start": "8"
+    },
+    {
+      "any_movement": false,
+      "boundary_change_detected": false,
+      "coverage_confident": true,
+      "date": "2026-12-17",
+      "end_gap_minutes": 4.2,
+      "h_end": "28",
+      "h_moved": false,
+      "h_movement": 0,
+      "h_start": "28",
+      "key": "2026-12-17|4:30",
+      "last_observed_at": "2026-12-17T16:10:45.293067-07:00",
+      "shift": "4:30",
+      "shift_breakdown": {
+        "auto_dr": 0,
+        "board_time": "December 17, 2026 @ 1:21 PM",
+        "container_ht": 3,
+        "container_lashers": 12,
+        "containers": 15,
+        "deltaport": 76,
+        "fsd": 46,
+        "gang_jobs": 0,
+        "rated": 122,
+        "ship_count": 7,
+        "ship_jobs": 132,
+        "ship_types": {
+          "AGRI": 1,
+          "CONTAINER": 2,
+          "LOTS OF DOOR PRIZES TO GIVE AWAY": 1,
+          "MEMBERS SIGN UP 2027 AND CASUALS SIGN UP 2027 (TRAINING PAGE)": 1,
+          "STEEL": 2
+        },
+        "total": 254
+      },
+      "start_delay_minutes": 0.4,
+      "started_observing_at": "2026-12-17T15:15:23.470093-07:00",
+      "t_end": "8",
+      "t_moved": false,
+      "t_movement": 0,
+      "t_start": "8"
     }
   ],
   "worked_reports": [

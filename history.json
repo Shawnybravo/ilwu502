@@ -31113,6 +31113,53 @@
           "status": 2
         }
       ]
+    },
+    {
+      "captured_at": "2026-12-17T23:30:30.348919+00:00",
+      "forecast": [
+        {
+          "date": "Wed Dec 16",
+          "day": "Wed",
+          "quantity": 35,
+          "status": 3
+        },
+        {
+          "date": "Thu Dec 17",
+          "day": "Thu",
+          "quantity": 22,
+          "status": 2
+        },
+        {
+          "date": "Fri Dec 18",
+          "day": "Fri",
+          "quantity": 35,
+          "status": 3
+        },
+        {
+          "date": "Sat Dec 19",
+          "day": "Sat",
+          "quantity": 30,
+          "status": 3
+        },
+        {
+          "date": "Sun Dec 20",
+          "day": "Sun",
+          "quantity": 16,
+          "status": 2
+        },
+        {
+          "date": "Mon Dec 21",
+          "day": "Mon",
+          "quantity": 22,
+          "status": 2
+        },
+        {
+          "date": "Tue Dec 22",
+          "day": "Tue",
+          "quantity": 22,
+          "status": 2
+        }
+      ]
     }
   ],
   "board_1am": [
@@ -84870,6 +84917,31 @@
         "AUTO": 2,
         "CONTAINER": 2,
         "LOTS OF DOOR PRIZES TO GIVE AWAY": 1,
+        "MEMBERS SIGN UP 2027 AND CASUAL SIGN UP 2027 (TRAINING SIGN UP)": 1,
+        "PREFER PEOPLE THAT HAVENT ALREADY RAN THE DRILL IN THE PAST": 1,
+        "STEEL": 2,
+        "WHICH MEANS, YOU WILL BE CALLED BACK UNITL": 1
+      },
+      "total": 276
+    },
+    {
+      "auto_dr": 86,
+      "board_time": "December 17, 2026 @ 4:25 PM",
+      "captured_at": "2026-12-17T23:30:29.757812+00:00",
+      "container_ht": 2,
+      "container_lashers": 42,
+      "containers": 44,
+      "deltaport": 41,
+      "fsd": 17,
+      "gang_jobs": 92,
+      "rated": 58,
+      "ship_count": 11,
+      "ship_jobs": 126,
+      "ship_types": {
+        "AGRI": 1,
+        "AUTO": 2,
+        "CONTAINER": 2,
+        "LOTS OF DOOR PRIZES TO GIVE AWAY. FOR TICKETS:": 1,
         "MEMBERS SIGN UP 2027 AND CASUAL SIGN UP 2027 (TRAINING SIGN UP)": 1,
         "PREFER PEOPLE THAT HAVENT ALREADY RAN THE DRILL IN THE PAST": 1,
         "STEEL": 2,

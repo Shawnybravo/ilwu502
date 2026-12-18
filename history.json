@@ -102104,6 +102104,47 @@
       "t_moved": false,
       "t_movement": 0,
       "t_start": "8"
+    },
+    {
+      "any_movement": true,
+      "boundary_change_detected": false,
+      "coverage_confident": true,
+      "date": "2026-12-18",
+      "end_gap_minutes": 4.5,
+      "h_end": "77",
+      "h_moved": true,
+      "h_movement": 49,
+      "h_start": "28",
+      "key": "2026-12-18|8 AM",
+      "last_observed_at": "2026-12-18T15:10:27.955232-07:00",
+      "shift": "8 AM",
+      "shift_breakdown": {
+        "auto_dr": 0,
+        "board_time": "December 18, 2026 @ 2:53 PM",
+        "container_ht": 2,
+        "container_lashers": 36,
+        "containers": 38,
+        "deltaport": 46,
+        "fsd": 0,
+        "gang_jobs": 0,
+        "rated": 46,
+        "ship_count": 7,
+        "ship_jobs": 110,
+        "ship_types": {
+          "AGRI": 1,
+          "CONTAINER": 2,
+          "LOTS OF DOOR PRIZES TO GIVE AWAY. FOR TICKETS:": 1,
+          "STEEL": 2,
+          "WHICH MEANS, YOU WILL BE CALLED BACK UNITL": 1
+        },
+        "total": 156
+      },
+      "start_delay_minutes": 0.8,
+      "started_observing_at": "2026-12-18T06:45:47.877015-07:00",
+      "t_end": "8",
+      "t_moved": false,
+      "t_movement": 0,
+      "t_start": "8"
     }
   ],
   "worked_reports": [

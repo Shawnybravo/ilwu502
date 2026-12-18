@@ -88487,6 +88487,42 @@
         },
         "total": 149
       }
+    },
+    {
+      "attributed_shift": "8 AM",
+      "attribution_is_inferred": true,
+      "board": "H",
+      "crossed_shift_boundary": false,
+      "detected_at": "2026-12-18T08:15:43.094933-07:00",
+      "member_position": "H-16",
+      "movement": 49,
+      "new_pin": "77",
+      "old_pin": "28",
+      "previous_check_at": "2026-12-18T08:10:29.143723-07:00",
+      "shift_breakdown": {
+        "auto_dr": 86,
+        "board_time": "December 18, 2026 @ 7:35 AM",
+        "container_ht": 2,
+        "container_lashers": 42,
+        "containers": 44,
+        "deltaport": 41,
+        "fsd": 17,
+        "gang_jobs": 92,
+        "rated": 58,
+        "ship_count": 11,
+        "ship_jobs": 126,
+        "ship_types": {
+          "AGRI": 1,
+          "AUTO": 2,
+          "CONTAINER": 2,
+          "LOTS OF DOOR PRIZES TO GIVE AWAY. FOR TICKETS:": 1,
+          "MEMBERS SIGN UP 2027 AND CASUAL SIGN UP 2027 (TRAINING SIGN UP)": 1,
+          "PREFER PEOPLE THAT HAVENT ALREADY RAN THE DRILL IN THE PAST": 1,
+          "STEEL": 2,
+          "WHICH MEANS, YOU WILL BE CALLED BACK UNITL": 1
+        },
+        "total": 276
+      }
     }
   ],
   "shift_outcomes": [

@@ -40550,6 +40550,27 @@
         "STEEL": 2
       },
       "total": 313
+    },
+    {
+      "auto_dr": 0,
+      "board_time": "December 18, 2026 @ 1:27 PM",
+      "captured_at": "2026-12-18T20:30:33.451738+00:00",
+      "container_ht": 3,
+      "container_lashers": 54,
+      "containers": 57,
+      "deltaport": 146,
+      "fsd": 16,
+      "gang_jobs": 0,
+      "rated": 162,
+      "ship_count": 6,
+      "ship_jobs": 151,
+      "ship_types": {
+        "AGRI": 1,
+        "CONTAINER": 2,
+        "LOTS OF DOOR PRIZES TO GIVE AWAY. FOR TICKETS:": 1,
+        "STEEL": 2
+      },
+      "total": 313
     }
   ],
   "board_430": [
@@ -63540,6 +63561,27 @@
         "CONTAINER": 2,
         "LOTS OF DOOR PRIZES TO GIVE AWAY. FOR TICKETS:": 1,
         "MEMBERS SIGN UP 2027 AND CASUALS SIGN UP 2027 (TRAINING PAGE)": 1,
+        "STEEL": 2
+      },
+      "total": 300
+    },
+    {
+      "auto_dr": 0,
+      "board_time": "December 18, 2026 @ 1:26 PM",
+      "captured_at": "2026-12-18T20:30:32.776904+00:00",
+      "container_ht": 3,
+      "container_lashers": 54,
+      "containers": 57,
+      "deltaport": 129,
+      "fsd": 20,
+      "gang_jobs": 0,
+      "rated": 149,
+      "ship_count": 6,
+      "ship_jobs": 151,
+      "ship_types": {
+        "AGRI": 1,
+        "CONTAINER": 2,
+        "LOTS OF DOOR PRIZES TO GIVE AWAY. FOR TICKETS:": 1,
         "STEEL": 2
       },
       "total": 300

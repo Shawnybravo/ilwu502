@@ -86004,6 +86004,28 @@
         "WHICH MEANS, YOU WILL BE CALLED BACK UNITL": 1
       },
       "total": 156
+    },
+    {
+      "auto_dr": 0,
+      "board_time": "December 18, 2026 @ 3:39 PM",
+      "captured_at": "2026-12-18T22:40:27.966107+00:00",
+      "container_ht": 2,
+      "container_lashers": 36,
+      "containers": 38,
+      "deltaport": 46,
+      "fsd": 20,
+      "gang_jobs": 0,
+      "rated": 66,
+      "ship_count": 7,
+      "ship_jobs": 110,
+      "ship_types": {
+        "AGRI": 1,
+        "CONTAINER": 2,
+        "LOTS OF DOOR PRIZES TO GIVE AWAY. FOR TICKETS:": 1,
+        "STEEL": 2,
+        "WHICH MEANS, YOU WILL BE CALLED BACK UNITL": 1
+      },
+      "total": 176
     }
   ],
   "pin_moves": [

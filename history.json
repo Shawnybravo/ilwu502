@@ -40086,6 +40086,28 @@
         "STEEL": 1
       },
       "total": 140
+    },
+    {
+      "auto_dr": 0,
+      "board_time": "December 18, 2026 @ 5:55 AM",
+      "captured_at": "2026-12-18T13:00:37.198372+00:00",
+      "container_ht": 0,
+      "container_lashers": 0,
+      "containers": 0,
+      "deltaport": 0,
+      "fsd": 0,
+      "gang_jobs": 0,
+      "rated": 0,
+      "ship_count": 6,
+      "ship_jobs": 60,
+      "ship_types": {
+        "AGRI": 1,
+        "CONTAINER": 2,
+        "LOTS OF DOOR PRIZES TO GIVE AWAY. FOR TICKETS:": 1,
+        "MEMBERS SIGN UP 2027 AND CASUAL SIGN UP 2027 (TRAINING PAGE)": 1,
+        "STEEL": 1
+      },
+      "total": 60
     }
   ],
   "board_430": [
@@ -62903,6 +62925,28 @@
         "STEEL": 2
       },
       "total": 254
+    },
+    {
+      "auto_dr": 0,
+      "board_time": "December 18, 2026 @ 5:58 AM",
+      "captured_at": "2026-12-18T13:00:36.449175+00:00",
+      "container_ht": 0,
+      "container_lashers": 0,
+      "containers": 0,
+      "deltaport": 0,
+      "fsd": 0,
+      "gang_jobs": 0,
+      "rated": 0,
+      "ship_count": 7,
+      "ship_jobs": 60,
+      "ship_types": {
+        "AGRI": 1,
+        "CONTAINER": 2,
+        "LOTS OF DOOR PRIZES TO GIVE AWAY. FOR TICKETS:": 1,
+        "MEMBERS SIGN UP 2027 AND CASUALS SIGN UP 2027 (TRAINING PAGE)": 1,
+        "STEEL": 2
+      },
+      "total": 60
     }
   ],
   "board_8am": [

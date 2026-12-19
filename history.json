@@ -64165,6 +64165,27 @@
         "STEEL": 2
       },
       "total": 167
+    },
+    {
+      "auto_dr": 0,
+      "board_time": "December 19, 2026 @ 1:04 PM",
+      "captured_at": "2026-12-19T20:05:35.497520+00:00",
+      "container_ht": 1,
+      "container_lashers": 30,
+      "containers": 31,
+      "deltaport": 65,
+      "fsd": 30,
+      "gang_jobs": 0,
+      "rated": 95,
+      "ship_count": 5,
+      "ship_jobs": 72,
+      "ship_types": {
+        "AGRI": 1,
+        "CONTAINER": 1,
+        "COPPER": 1,
+        "STEEL": 2
+      },
+      "total": 167
     }
   ],
   "board_8am": [
@@ -86637,6 +86658,28 @@
       "auto_dr": 0,
       "board_time": "December 19, 2026 @ 1:00 PM",
       "captured_at": "2026-12-19T20:00:33.307035+00:00",
+      "container_ht": 2,
+      "container_lashers": 36,
+      "containers": 38,
+      "deltaport": 46,
+      "fsd": 21,
+      "gang_jobs": 9,
+      "rated": 67,
+      "ship_count": 7,
+      "ship_jobs": 56,
+      "ship_types": {
+        "AGRI": 1,
+        "CONTAINER": 2,
+        "COPPER": 1,
+        "STEEL": 2,
+        "WHICH MEANS, YOU WILL BE CALLED BACK UNITL": 1
+      },
+      "total": 132
+    },
+    {
+      "auto_dr": 0,
+      "board_time": "December 19, 2026 @ 1:03 PM",
+      "captured_at": "2026-12-19T20:05:36.075299+00:00",
       "container_ht": 2,
       "container_lashers": 36,
       "containers": 38,

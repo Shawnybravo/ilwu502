@@ -31818,6 +31818,53 @@
           "status": 2
         }
       ]
+    },
+    {
+      "captured_at": "2026-12-19T18:25:26.941565+00:00",
+      "forecast": [
+        {
+          "date": "Fri Dec 18",
+          "day": "Fri",
+          "quantity": 32,
+          "status": 3
+        },
+        {
+          "date": "Sat Dec 19",
+          "day": "Sat",
+          "quantity": 32,
+          "status": 3
+        },
+        {
+          "date": "Sun Dec 20",
+          "day": "Sun",
+          "quantity": 31,
+          "status": 3
+        },
+        {
+          "date": "Mon Dec 21",
+          "day": "Mon",
+          "quantity": 26,
+          "status": 2
+        },
+        {
+          "date": "Tue Dec 22",
+          "day": "Tue",
+          "quantity": 14,
+          "status": 2
+        },
+        {
+          "date": "Wed Dec 23",
+          "day": "Wed",
+          "quantity": 27,
+          "status": 2
+        },
+        {
+          "date": "Thu Dec 24",
+          "day": "Thu",
+          "quantity": 19,
+          "status": 2
+        }
+      ]
     }
   ],
   "board_1am": [
@@ -40752,6 +40799,26 @@
         "STEEL": 2
       },
       "total": 0
+    },
+    {
+      "auto_dr": 0,
+      "board_time": "December 19, 2026 @ 11:23 AM",
+      "captured_at": "2026-12-19T18:25:26.940734+00:00",
+      "container_ht": 2,
+      "container_lashers": 48,
+      "containers": 50,
+      "deltaport": 20,
+      "fsd": 0,
+      "gang_jobs": 0,
+      "rated": 20,
+      "ship_count": 5,
+      "ship_jobs": 50,
+      "ship_types": {
+        "AGRI": 1,
+        "CONTAINER": 2,
+        "STEEL": 2
+      },
+      "total": 70
     }
   ],
   "board_430": [
@@ -63888,6 +63955,26 @@
         "STEEL": 2
       },
       "total": 64
+    },
+    {
+      "auto_dr": 0,
+      "board_time": "December 19, 2026 @ 11:20 AM",
+      "captured_at": "2026-12-19T18:25:26.409491+00:00",
+      "container_ht": 1,
+      "container_lashers": 30,
+      "containers": 31,
+      "deltaport": 64,
+      "fsd": 0,
+      "gang_jobs": 0,
+      "rated": 64,
+      "ship_count": 4,
+      "ship_jobs": 31,
+      "ship_types": {
+        "AGRI": 1,
+        "CONTAINER": 1,
+        "STEEL": 2
+      },
+      "total": 95
     }
   ],
   "board_8am": [

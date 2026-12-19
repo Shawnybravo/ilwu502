@@ -40839,6 +40839,27 @@
         "STEEL": 2
       },
       "total": 97
+    },
+    {
+      "auto_dr": 0,
+      "board_time": "December 19, 2026 @ 12:32 PM",
+      "captured_at": "2026-12-19T19:35:23.519409+00:00",
+      "container_ht": 2,
+      "container_lashers": 48,
+      "containers": 50,
+      "deltaport": 20,
+      "fsd": 27,
+      "gang_jobs": 0,
+      "rated": 47,
+      "ship_count": 6,
+      "ship_jobs": 74,
+      "ship_types": {
+        "AGRI": 1,
+        "CONTAINER": 2,
+        "COPPER": 1,
+        "STEEL": 2
+      },
+      "total": 121
     }
   ],
   "board_430": [

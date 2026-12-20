@@ -32008,7 +32008,7 @@
       ]
     },
     {
-      "captured_at": "2026-12-20T15:35:26.810253+00:00",
+      "captured_at": "2026-12-20T15:41:16.213478+00:00",
       "forecast": [
         {
           "date": "Sat Dec 19",
@@ -32031,8 +32031,8 @@
         {
           "date": "Tue Dec 22",
           "day": "Tue",
-          "quantity": 13,
-          "status": 2
+          "quantity": 12,
+          "status": 1
         },
         {
           "date": "Wed Dec 23",
@@ -87232,7 +87232,7 @@
     {
       "auto_dr": 0,
       "board_time": "December 20, 2026 @ 8:34 AM",
-      "captured_at": "2026-12-20T15:35:26.806748+00:00",
+      "captured_at": "2026-12-20T15:41:16.210430+00:00",
       "container_ht": 0,
       "container_lashers": 0,
       "containers": 0,
@@ -90613,12 +90613,12 @@
       "attribution_is_inferred": true,
       "board": "T",
       "crossed_shift_boundary": false,
-      "detected_at": "2026-12-20T08:40:24.996289-07:00",
+      "detected_at": "2026-12-20T08:41:15.673227-07:00",
       "member_position": "H-16",
       "movement": -5,
       "new_pin": "32",
       "old_pin": "37",
-      "previous_check_at": "2026-12-20T08:35:26.806666-07:00",
+      "previous_check_at": "2026-12-20T08:25:24.778582-07:00",
       "shift_breakdown": {
         "auto_dr": 0,
         "board_time": "December 20, 2026 @ 8:34 AM",

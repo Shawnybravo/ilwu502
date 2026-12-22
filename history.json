@@ -66006,6 +66006,24 @@
         "STEEL": 1
       },
       "total": 86
+    },
+    {
+      "auto_dr": 0,
+      "board_time": "December 22, 2026 @ 1:32 PM",
+      "captured_at": "2026-12-22T20:35:28.455182+00:00",
+      "container_ht": 0,
+      "container_lashers": 0,
+      "containers": 0,
+      "deltaport": 33,
+      "fsd": 26,
+      "gang_jobs": 0,
+      "rated": 59,
+      "ship_count": 1,
+      "ship_jobs": 27,
+      "ship_types": {
+        "STEEL": 1
+      },
+      "total": 86
     }
   ],
   "board_8am": [

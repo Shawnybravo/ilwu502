@@ -32617,6 +32617,53 @@
           "status": 3
         }
       ]
+    },
+    {
+      "captured_at": "2026-12-22T18:35:28.344352+00:00",
+      "forecast": [
+        {
+          "date": "Mon Dec 21",
+          "day": "Mon",
+          "quantity": 24,
+          "status": 2
+        },
+        {
+          "date": "Tue Dec 22",
+          "day": "Tue",
+          "quantity": 5,
+          "status": 1
+        },
+        {
+          "date": "Wed Dec 23",
+          "day": "Wed",
+          "quantity": 26,
+          "status": 2
+        },
+        {
+          "date": "Thu Dec 24",
+          "day": "Thu",
+          "quantity": 15,
+          "status": 2
+        },
+        {
+          "date": "Fri Dec 25",
+          "day": "Fri",
+          "quantity": 0,
+          "status": 1
+        },
+        {
+          "date": "Sat Dec 26",
+          "day": "Sat",
+          "quantity": 43,
+          "status": 3
+        },
+        {
+          "date": "Sun Dec 27",
+          "day": "Sun",
+          "quantity": 35,
+          "status": 3
+        }
+      ]
     }
   ],
   "board_1am": [
@@ -65769,6 +65816,25 @@
       "auto_dr": 0,
       "board_time": "December 22, 2026 @ 11:25 AM",
       "captured_at": "2026-12-22T18:25:28.810284+00:00",
+      "container_ht": 0,
+      "container_lashers": 0,
+      "containers": 0,
+      "deltaport": 1,
+      "fsd": 1,
+      "gang_jobs": 430,
+      "rated": 2,
+      "ship_count": 2,
+      "ship_jobs": 430,
+      "ship_types": {
+        "CASUALS FOR 430 WILL BE CUT AND MUST PLUG IN FOR WED": 1,
+        "STEEL": 1
+      },
+      "total": 862
+    },
+    {
+      "auto_dr": 0,
+      "board_time": "December 22, 2026 @ 11:31 AM",
+      "captured_at": "2026-12-22T18:35:27.480228+00:00",
       "container_ht": 0,
       "container_lashers": 0,
       "containers": 0,

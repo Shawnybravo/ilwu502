@@ -41720,6 +41720,26 @@
         "STEEL": 1
       },
       "total": 889
+    },
+    {
+      "auto_dr": 0,
+      "board_time": "December 22, 2026 @ 5:41 AM",
+      "captured_at": "2026-12-22T12:45:30.214547+00:00",
+      "container_ht": 0,
+      "container_lashers": 0,
+      "containers": 0,
+      "deltaport": 0,
+      "fsd": 0,
+      "gang_jobs": 430,
+      "rated": 0,
+      "ship_count": 3,
+      "ship_jobs": 440,
+      "ship_types": {
+        "CASUALS FOR 430 WILL BE CUT AND MUST PLUG IN FOR WED": 1,
+        "CONTAINER": 1,
+        "STEEL": 1
+      },
+      "total": 870
     }
   ],
   "board_430": [

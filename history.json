@@ -33181,6 +33181,53 @@
           "status": 3
         }
       ]
+    },
+    {
+      "captured_at": "2026-12-24T07:00:49.948326+00:00",
+      "forecast": [
+        {
+          "date": "Wed Dec 23",
+          "day": "Wed",
+          "quantity": 20,
+          "status": 2
+        },
+        {
+          "date": "Thu Dec 24",
+          "day": "Thu",
+          "quantity": 8,
+          "status": 1
+        },
+        {
+          "date": "Fri Dec 25",
+          "day": "Fri",
+          "quantity": 0,
+          "status": 1
+        },
+        {
+          "date": "Sat Dec 26",
+          "day": "Sat",
+          "quantity": 37,
+          "status": 3
+        },
+        {
+          "date": "Sun Dec 27",
+          "day": "Sun",
+          "quantity": 47,
+          "status": 3
+        },
+        {
+          "date": "Mon Dec 28",
+          "day": "Mon",
+          "quantity": 39,
+          "status": 3
+        },
+        {
+          "date": "Tue Dec 29",
+          "day": "Tue",
+          "quantity": 13,
+          "status": 2
+        }
+      ]
     }
   ],
   "board_1am": [

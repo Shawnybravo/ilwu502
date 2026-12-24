@@ -42971,6 +42971,26 @@
         "PREDISPATCH SATURDAY FOR SUNDAY DEC 27TH": 1
       },
       "total": 144
+    },
+    {
+      "auto_dr": 0,
+      "board_time": "December 24, 2026 @ 12:29 PM",
+      "captured_at": "2026-12-24T19:30:27.758956+00:00",
+      "container_ht": 7,
+      "container_lashers": 36,
+      "containers": 43,
+      "deltaport": 13,
+      "fsd": 34,
+      "gang_jobs": 27,
+      "rated": 47,
+      "ship_count": 6,
+      "ship_jobs": 70,
+      "ship_types": {
+        "AGRI": 2,
+        "CONTAINER": 3,
+        "PREDISPATCH SATURDAY FOR SUNDAY DEC 27TH": 1
+      },
+      "total": 144
     }
   ],
   "board_430": [
@@ -67347,6 +67367,25 @@
         "PREDISPATCH THUR DEC 24TH FOR SAT DEC 26TH": 1
       },
       "total": 0
+    },
+    {
+      "auto_dr": 0,
+      "board_time": "December 24, 2026 @ 12:28 PM",
+      "captured_at": "2026-12-24T19:30:27.064511+00:00",
+      "container_ht": 0,
+      "container_lashers": 0,
+      "containers": 0,
+      "deltaport": 0,
+      "fsd": 0,
+      "gang_jobs": 0,
+      "rated": 0,
+      "ship_count": 2,
+      "ship_jobs": 0,
+      "ship_types": {
+        "PREDISPATCH SAT DEC26TH FOR SUN DEC 27TH": 1,
+        "PREDISPATCH THUR DEC 24TH FOR SAT DEC 26TH": 1
+      },
+      "total": 0
     }
   ],
   "board_8am": [
@@ -91300,6 +91339,28 @@
         "WHICH MEANS, YOU WILL BE CALLED BACK UNITL": 1
       },
       "total": 198
+    },
+    {
+      "auto_dr": 0,
+      "board_time": "December 24, 2026 @ 12:29 PM",
+      "captured_at": "2026-12-24T19:30:27.757591+00:00",
+      "container_ht": 6,
+      "container_lashers": 58,
+      "containers": 64,
+      "deltaport": 14,
+      "fsd": 47,
+      "gang_jobs": 27,
+      "rated": 61,
+      "ship_count": 8,
+      "ship_jobs": 109,
+      "ship_types": {
+        "AGRI": 1,
+        "CONTAINER": 4,
+        "PREDISPATCH SATURDAY FOR SUNDAY DEC 27TH": 1,
+        "STEEL": 1,
+        "WHICH MEANS, YOU WILL BE CALLED BACK UNITL": 1
+      },
+      "total": 197
     }
   ],
   "pin_moves": [

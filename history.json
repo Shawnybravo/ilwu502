@@ -33463,6 +33463,53 @@
           "status": 2
         }
       ]
+    },
+    {
+      "captured_at": "2026-12-24T18:55:23.372472+00:00",
+      "forecast": [
+        {
+          "date": "Wed Dec 23",
+          "day": "Wed",
+          "quantity": 20,
+          "status": 2
+        },
+        {
+          "date": "Thu Dec 24",
+          "day": "Thu",
+          "quantity": 8,
+          "status": 1
+        },
+        {
+          "date": "Fri Dec 25",
+          "day": "Fri",
+          "quantity": 0,
+          "status": 1
+        },
+        {
+          "date": "Sat Dec 26",
+          "day": "Sat",
+          "quantity": 35,
+          "status": 3
+        },
+        {
+          "date": "Sun Dec 27",
+          "day": "Sun",
+          "quantity": 41,
+          "status": 3
+        },
+        {
+          "date": "Mon Dec 28",
+          "day": "Mon",
+          "quantity": 30,
+          "status": 3
+        },
+        {
+          "date": "Tue Dec 29",
+          "day": "Tue",
+          "quantity": 34,
+          "status": 3
+        }
+      ]
     }
   ],
   "board_1am": [
@@ -42904,6 +42951,26 @@
         "PREDISPATCH THUR DEC 24TH FOR SAT DEC 26TH": 1
       },
       "total": 90
+    },
+    {
+      "auto_dr": 0,
+      "board_time": "December 24, 2026 @ 11:53 AM",
+      "captured_at": "2026-12-24T18:55:23.371837+00:00",
+      "container_ht": 7,
+      "container_lashers": 36,
+      "containers": 43,
+      "deltaport": 13,
+      "fsd": 34,
+      "gang_jobs": 27,
+      "rated": 47,
+      "ship_count": 6,
+      "ship_jobs": 70,
+      "ship_types": {
+        "AGRI": 2,
+        "CONTAINER": 3,
+        "PREDISPATCH SATURDAY FOR SUNDAY DEC 27TH": 1
+      },
+      "total": 144
     }
   ],
   "board_430": [
@@ -91211,6 +91278,28 @@
         "WHICH MEANS, YOU WILL BE CALLED BACK UNITL": 1
       },
       "total": 51
+    },
+    {
+      "auto_dr": 0,
+      "board_time": "December 24, 2026 @ 11:51 AM",
+      "captured_at": "2026-12-24T18:55:23.370251+00:00",
+      "container_ht": 6,
+      "container_lashers": 58,
+      "containers": 64,
+      "deltaport": 15,
+      "fsd": 47,
+      "gang_jobs": 27,
+      "rated": 62,
+      "ship_count": 8,
+      "ship_jobs": 109,
+      "ship_types": {
+        "AGRI": 1,
+        "CONTAINER": 4,
+        "PREDISPATCH SATURDAY FOR SUNDAY DEC 27TH": 1,
+        "STEEL": 1,
+        "WHICH MEANS, YOU WILL BE CALLED BACK UNITL": 1
+      },
+      "total": 198
     }
   ],
   "pin_moves": [

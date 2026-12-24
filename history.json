@@ -42837,6 +42837,26 @@
         "PREDISPATCH THUR DEC 24TH FOR SAT DEC 26TH": 1
       },
       "total": 22
+    },
+    {
+      "auto_dr": 0,
+      "board_time": "December 24, 2026 @ 11:35 AM",
+      "captured_at": "2026-12-24T18:35:27.354643+00:00",
+      "container_ht": 7,
+      "container_lashers": 36,
+      "containers": 43,
+      "deltaport": 13,
+      "fsd": 34,
+      "gang_jobs": 0,
+      "rated": 47,
+      "ship_count": 6,
+      "ship_jobs": 43,
+      "ship_types": {
+        "AGRI": 2,
+        "CONTAINER": 3,
+        "PREDISPATCH THUR DEC 24TH FOR SAT DEC 26TH": 1
+      },
+      "total": 90
     }
   ],
   "board_430": [

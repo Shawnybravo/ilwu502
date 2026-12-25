@@ -108729,6 +108729,43 @@
       "t_moved": false,
       "t_movement": 0,
       "t_start": "90"
+    },
+    {
+      "any_movement": false,
+      "boundary_change_detected": false,
+      "coverage_confident": true,
+      "date": "2026-12-25",
+      "end_gap_minutes": 4.4,
+      "h_end": "54",
+      "h_moved": false,
+      "h_movement": 0,
+      "h_start": "54",
+      "key": "2026-12-25|4:30",
+      "last_observed_at": "2026-12-25T16:10:36.934021-07:00",
+      "shift": "4:30",
+      "shift_breakdown": {
+        "auto_dr": 0,
+        "board_time": "December 24, 2026 @ 1:13 PM",
+        "container_ht": 0,
+        "container_lashers": 0,
+        "containers": 0,
+        "deltaport": 0,
+        "fsd": 0,
+        "gang_jobs": 0,
+        "rated": 0,
+        "ship_count": 1,
+        "ship_jobs": 0,
+        "ship_types": {
+          "PREDISPATCH SAT DEC26TH FOR SUN DEC 27TH": 1
+        },
+        "total": 0
+      },
+      "start_delay_minutes": 0.5,
+      "started_observing_at": "2026-12-25T15:15:29.203173-07:00",
+      "t_end": "90",
+      "t_moved": false,
+      "t_movement": 0,
+      "t_start": "90"
     }
   ],
   "worked_reports": [

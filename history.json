@@ -108649,6 +108649,45 @@
       "t_moved": false,
       "t_movement": 0,
       "t_start": "90"
+    },
+    {
+      "any_movement": false,
+      "boundary_change_detected": false,
+      "coverage_confident": true,
+      "date": "2026-12-25",
+      "end_gap_minutes": 4.6,
+      "h_end": "54",
+      "h_moved": false,
+      "h_movement": 0,
+      "h_start": "54",
+      "key": "2026-12-25|Graveyard",
+      "last_observed_at": "2026-12-25T06:40:25.770766-07:00",
+      "shift": "Graveyard",
+      "shift_breakdown": {
+        "auto_dr": 0,
+        "board_time": "December 24, 2026 @ 1:13 PM",
+        "container_ht": 7,
+        "container_lashers": 36,
+        "containers": 43,
+        "deltaport": 13,
+        "fsd": 34,
+        "gang_jobs": 27,
+        "rated": 47,
+        "ship_count": 6,
+        "ship_jobs": 70,
+        "ship_types": {
+          "AGRI": 2,
+          "CONTAINER": 3,
+          "PREDISPATCH SATURDAY FOR SUNDAY DEC 27TH": 1
+        },
+        "total": 144
+      },
+      "start_delay_minutes": 0.5,
+      "started_observing_at": "2026-12-24T16:15:28.947763-07:00",
+      "t_end": "90",
+      "t_moved": false,
+      "t_movement": 0,
+      "t_start": "90"
     }
   ],
   "worked_reports": [

@@ -67793,6 +67793,28 @@
         "STEEL": 1
       },
       "total": 396
+    },
+    {
+      "auto_dr": 65,
+      "board_time": "December 26, 2026 @ 12:31 PM",
+      "captured_at": "2026-12-26T19:35:26.715865+00:00",
+      "container_ht": 0,
+      "container_lashers": 0,
+      "containers": 0,
+      "deltaport": 183,
+      "fsd": 52,
+      "gang_jobs": 68,
+      "rated": 235,
+      "ship_count": 7,
+      "ship_jobs": 94,
+      "ship_types": {
+        "AUTO": 1,
+        "CONT": 3,
+        "CONT BOATMAN : DODD": 1,
+        "PREDISPATCH SAT DEC26TH FOR SUN DEC 27TH": 1,
+        "STEEL": 1
+      },
+      "total": 397
     }
   ],
   "board_8am": [

@@ -43219,6 +43219,27 @@
         "PREDISPATCH SATURDAY FOR SUNDAY DEC 27TH": 1
       },
       "total": 54
+    },
+    {
+      "auto_dr": 0,
+      "board_time": "December 26, 2026 @ 11:34 AM",
+      "captured_at": "2026-12-26T18:35:27.298059+00:00",
+      "container_ht": 2,
+      "container_lashers": 0,
+      "containers": 2,
+      "deltaport": 17,
+      "fsd": 0,
+      "gang_jobs": 27,
+      "rated": 17,
+      "ship_count": 7,
+      "ship_jobs": 78,
+      "ship_types": {
+        "AGRI": 2,
+        "CONT": 1,
+        "CONTAINER": 3,
+        "PREDISPATCH SATURDAY FOR SUNDAY DEC 27TH": 1
+      },
+      "total": 122
     }
   ],
   "board_430": [
@@ -67688,6 +67709,26 @@
         "PREDISPATCH SAT DEC26TH FOR SUN DEC 27TH": 1
       },
       "total": 78
+    },
+    {
+      "auto_dr": 65,
+      "board_time": "December 26, 2026 @ 11:31 AM",
+      "captured_at": "2026-12-26T18:35:26.538226+00:00",
+      "container_ht": 0,
+      "container_lashers": 0,
+      "containers": 0,
+      "deltaport": 183,
+      "fsd": 0,
+      "gang_jobs": 68,
+      "rated": 183,
+      "ship_count": 4,
+      "ship_jobs": 54,
+      "ship_types": {
+        "AUTO": 1,
+        "CONT": 2,
+        "PREDISPATCH SAT DEC26TH FOR SUN DEC 27TH": 1
+      },
+      "total": 305
     }
   ],
   "board_8am": [

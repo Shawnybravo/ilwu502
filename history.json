@@ -91798,6 +91798,29 @@
         "WHICH MEANS, YOU WILL BE CALLED BACK UNITL": 1
       },
       "total": 128
+    },
+    {
+      "auto_dr": 61,
+      "board_time": "December 26, 2026 @ 11:16 AM",
+      "captured_at": "2026-12-26T18:20:25.855950+00:00",
+      "container_ht": 0,
+      "container_lashers": 0,
+      "containers": 0,
+      "deltaport": 0,
+      "fsd": 0,
+      "gang_jobs": 91,
+      "rated": 0,
+      "ship_count": 9,
+      "ship_jobs": 37,
+      "ship_types": {
+        "AGRI": 1,
+        "AUTO": 1,
+        "CONTAINER": 4,
+        "PREDISPATCH SATURDAY FOR SUNDAY DEC 27TH": 1,
+        "STEEL": 1,
+        "WHICH MEANS, YOU WILL BE CALLED BACK UNITL": 1
+      },
+      "total": 128
     }
   ],
   "pin_moves": [

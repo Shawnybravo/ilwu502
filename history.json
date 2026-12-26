@@ -43152,6 +43152,26 @@
         "PREDISPATCH SATURDAY FOR SUNDAY DEC 27TH": 1
       },
       "total": 144
+    },
+    {
+      "auto_dr": 0,
+      "board_time": "December 26, 2026 @ 5:53 AM",
+      "captured_at": "2026-12-26T12:55:25.989171+00:00",
+      "container_ht": 0,
+      "container_lashers": 0,
+      "containers": 0,
+      "deltaport": 0,
+      "fsd": 0,
+      "gang_jobs": 27,
+      "rated": 0,
+      "ship_count": 6,
+      "ship_jobs": 27,
+      "ship_types": {
+        "AGRI": 2,
+        "CONTAINER": 3,
+        "PREDISPATCH SATURDAY FOR SUNDAY DEC 27TH": 1
+      },
+      "total": 54
     }
   ],
   "board_430": [

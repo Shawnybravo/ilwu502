@@ -43741,6 +43741,28 @@
         "STEEL": 1
       },
       "total": 169
+    },
+    {
+      "auto_dr": 0,
+      "board_time": "December 27, 2026 @ 3:15 PM",
+      "captured_at": "2026-12-27T22:15:24.386844+00:00",
+      "container_ht": 2,
+      "container_lashers": 48,
+      "containers": 50,
+      "deltaport": 52,
+      "fsd": 31,
+      "gang_jobs": 5,
+      "rated": 83,
+      "ship_count": 7,
+      "ship_jobs": 79,
+      "ship_types": {
+        "236-919-9471": 1,
+        "AGRI": 1,
+        "CONT": 1,
+        "CONTAINER": 3,
+        "STEEL": 1
+      },
+      "total": 167
     }
   ],
   "board_430": [
@@ -110289,6 +110311,47 @@
       },
       "start_delay_minutes": 0.5,
       "started_observing_at": "2026-12-26T16:15:29.656849-07:00",
+      "t_end": "90",
+      "t_moved": false,
+      "t_movement": 0,
+      "t_start": "90"
+    },
+    {
+      "any_movement": true,
+      "boundary_change_detected": false,
+      "coverage_confident": true,
+      "date": "2026-12-27",
+      "end_gap_minutes": 4.5,
+      "h_end": "28",
+      "h_moved": true,
+      "h_movement": -26,
+      "h_start": "54",
+      "key": "2026-12-27|8 AM",
+      "last_observed_at": "2026-12-27T15:10:27.973409-07:00",
+      "shift": "8 AM",
+      "shift_breakdown": {
+        "auto_dr": 0,
+        "board_time": "December 27, 2026 @ 3:05 PM",
+        "container_ht": 2,
+        "container_lashers": 17,
+        "containers": 19,
+        "deltaport": 83,
+        "fsd": 10,
+        "gang_jobs": 0,
+        "rated": 93,
+        "ship_count": 7,
+        "ship_jobs": 57,
+        "ship_types": {
+          "AGRI": 1,
+          "CONT": 1,
+          "CONTAINER": 3,
+          "STEEL": 1,
+          "WHICH MEANS, YOU WILL BE CALLED BACK UNITL": 1
+        },
+        "total": 150
+      },
+      "start_delay_minutes": 0.5,
+      "started_observing_at": "2026-12-27T06:45:31.656753-07:00",
       "t_end": "90",
       "t_moved": false,
       "t_movement": 0,

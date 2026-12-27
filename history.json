@@ -43446,6 +43446,28 @@
         "STEEL": 1
       },
       "total": 211
+    },
+    {
+      "auto_dr": 0,
+      "board_time": "December 27, 2026 @ 5:45 AM",
+      "captured_at": "2026-12-27T12:50:24.333644+00:00",
+      "container_ht": 0,
+      "container_lashers": 0,
+      "containers": 0,
+      "deltaport": 0,
+      "fsd": 0,
+      "gang_jobs": 27,
+      "rated": 0,
+      "ship_count": 6,
+      "ship_jobs": 27,
+      "ship_types": {
+        "CONT": 1,
+        "CONT BOATMAN :": 1,
+        "CONTAINER": 2,
+        "PREDISPATCH SATURDAY FOR SUNDAY DEC 27TH": 1,
+        "STEEL": 1
+      },
+      "total": 54
     }
   ],
   "board_430": [
@@ -68021,6 +68043,26 @@
         "STEEL": 1
       },
       "total": 397
+    },
+    {
+      "auto_dr": 0,
+      "board_time": "December 27, 2026 @ 5:46 AM",
+      "captured_at": "2026-12-27T12:50:23.772917+00:00",
+      "container_ht": 0,
+      "container_lashers": 0,
+      "containers": 0,
+      "deltaport": 0,
+      "fsd": 0,
+      "gang_jobs": 0,
+      "rated": 0,
+      "ship_count": 5,
+      "ship_jobs": 0,
+      "ship_types": {
+        "CONT": 3,
+        "CONT BOATMAN :": 1,
+        "STEEL": 1
+      },
+      "total": 0
     }
   ],
   "board_8am": [

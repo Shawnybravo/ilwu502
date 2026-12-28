@@ -68757,6 +68757,28 @@
         "STEEL": 1
       },
       "total": 5
+    },
+    {
+      "auto_dr": 0,
+      "board_time": "December 28, 2026 @ 9:49 AM",
+      "captured_at": "2026-12-28T16:50:30.022137+00:00",
+      "container_ht": 0,
+      "container_lashers": 0,
+      "containers": 0,
+      "deltaport": 0,
+      "fsd": 0,
+      "gang_jobs": 5,
+      "rated": 0,
+      "ship_count": 7,
+      "ship_jobs": 0,
+      "ship_types": {
+        "AGRI": 1,
+        "CANS": 1,
+        "CONT": 1,
+        "CONTAINER": 3,
+        "STEEL": 1
+      },
+      "total": 5
     }
   ],
   "board_8am": [

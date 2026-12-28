@@ -44179,6 +44179,27 @@
         "CONTAINER": 1
       },
       "total": 56
+    },
+    {
+      "auto_dr": 0,
+      "board_time": "December 28, 2026 @ 12:48 PM",
+      "captured_at": "2026-12-28T19:50:37.714170+00:00",
+      "container_ht": 1,
+      "container_lashers": 18,
+      "containers": 19,
+      "deltaport": 13,
+      "fsd": 4,
+      "gang_jobs": 0,
+      "rated": 17,
+      "ship_count": 4,
+      "ship_jobs": 60,
+      "ship_types": {
+        "AGRI": 1,
+        "CONT": 1,
+        "CONTAINER": 1,
+        "STEEL": 1
+      },
+      "total": 77
     }
   ],
   "board_430": [

@@ -34356,6 +34356,53 @@
           "status": 1
         }
       ]
+    },
+    {
+      "captured_at": "2026-12-28T19:00:37.328019+00:00",
+      "forecast": [
+        {
+          "date": "Sun Dec 27",
+          "day": "Sun",
+          "quantity": 41,
+          "status": 3
+        },
+        {
+          "date": "Mon Dec 28",
+          "day": "Mon",
+          "quantity": 38,
+          "status": 3
+        },
+        {
+          "date": "Tue Dec 29",
+          "day": "Tue",
+          "quantity": 38,
+          "status": 3
+        },
+        {
+          "date": "Wed Dec 30",
+          "day": "Wed",
+          "quantity": 30,
+          "status": 3
+        },
+        {
+          "date": "Thu Dec 31",
+          "day": "Thu",
+          "quantity": 6,
+          "status": 1
+        },
+        {
+          "date": "Fri Jan 01",
+          "day": "Fri",
+          "quantity": 0,
+          "status": 1
+        },
+        {
+          "date": "Sat Jan 02",
+          "day": "Sat",
+          "quantity": 4,
+          "status": 1
+        }
+      ]
     }
   ],
   "board_1am": [
@@ -44112,6 +44159,26 @@
         "CONTAINER": 2
       },
       "total": 5
+    },
+    {
+      "auto_dr": 0,
+      "board_time": "December 28, 2026 @ 11:56 AM",
+      "captured_at": "2026-12-28T19:00:37.326938+00:00",
+      "container_ht": 1,
+      "container_lashers": 18,
+      "containers": 19,
+      "deltaport": 13,
+      "fsd": 0,
+      "gang_jobs": 5,
+      "rated": 13,
+      "ship_count": 3,
+      "ship_jobs": 38,
+      "ship_types": {
+        "AGRI": 1,
+        "CONT": 1,
+        "CONTAINER": 1
+      },
+      "total": 56
     }
   ],
   "board_430": [

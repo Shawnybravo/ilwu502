@@ -96690,6 +96690,72 @@
         },
         "total": 0
       }
+    },
+    {
+      "attributed_shift": "8 AM",
+      "attribution_is_inferred": true,
+      "board": "H",
+      "crossed_shift_boundary": false,
+      "detected_at": "2026-12-28T08:40:30.600503-07:00",
+      "member_position": "H-16",
+      "movement": 67,
+      "new_pin": "95",
+      "old_pin": "28",
+      "previous_check_at": "2026-12-28T08:35:25.971351-07:00",
+      "shift_breakdown": {
+        "auto_dr": 0,
+        "board_time": "December 27, 2026 @ 6:21 PM",
+        "container_ht": 3,
+        "container_lashers": 29,
+        "containers": 32,
+        "deltaport": 83,
+        "fsd": 40,
+        "gang_jobs": 0,
+        "rated": 123,
+        "ship_count": 7,
+        "ship_jobs": 85,
+        "ship_types": {
+          "53' CONT BOATMAN : IVERSON": 1,
+          "AGRI": 1,
+          "CONT": 1,
+          "CONTAINER": 3,
+          "WHICH MEANS, YOU WILL BE CALLED BACK UNITL": 1
+        },
+        "total": 208
+      }
+    },
+    {
+      "attributed_shift": "8 AM",
+      "attribution_is_inferred": true,
+      "board": "T",
+      "crossed_shift_boundary": false,
+      "detected_at": "2026-12-28T08:40:30.600503-07:00",
+      "member_position": "H-16",
+      "movement": -33,
+      "new_pin": "57",
+      "old_pin": "90",
+      "previous_check_at": "2026-12-28T08:35:25.971351-07:00",
+      "shift_breakdown": {
+        "auto_dr": 0,
+        "board_time": "December 27, 2026 @ 6:21 PM",
+        "container_ht": 3,
+        "container_lashers": 29,
+        "containers": 32,
+        "deltaport": 83,
+        "fsd": 40,
+        "gang_jobs": 0,
+        "rated": 123,
+        "ship_count": 7,
+        "ship_jobs": 85,
+        "ship_types": {
+          "53' CONT BOATMAN : IVERSON": 1,
+          "AGRI": 1,
+          "CONT": 1,
+          "CONTAINER": 3,
+          "WHICH MEANS, YOU WILL BE CALLED BACK UNITL": 1
+        },
+        "total": 208
+      }
     }
   ],
   "shift_outcomes": [

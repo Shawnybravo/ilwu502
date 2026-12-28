@@ -111402,6 +111402,47 @@
       "t_moved": true,
       "t_movement": -33,
       "t_start": "90"
+    },
+    {
+      "any_movement": false,
+      "boundary_change_detected": false,
+      "coverage_confident": true,
+      "date": "2026-12-28",
+      "end_gap_minutes": 4.5,
+      "h_end": "95",
+      "h_moved": false,
+      "h_movement": 0,
+      "h_start": "95",
+      "key": "2026-12-28|4:30",
+      "last_observed_at": "2026-12-28T16:10:29.726678-07:00",
+      "shift": "4:30",
+      "shift_breakdown": {
+        "auto_dr": 0,
+        "board_time": "December 28, 2026 @ 1:23 PM",
+        "container_ht": 3,
+        "container_lashers": 58,
+        "containers": 61,
+        "deltaport": 85,
+        "fsd": 50,
+        "gang_jobs": 1,
+        "rated": 135,
+        "ship_count": 7,
+        "ship_jobs": 106,
+        "ship_types": {
+          "AGRI": 1,
+          "CANS 53S": 1,
+          "CONT": 1,
+          "CONTAINER": 3,
+          "STEEL": 1
+        },
+        "total": 242
+      },
+      "start_delay_minutes": 0.5,
+      "started_observing_at": "2026-12-28T15:15:31.446297-07:00",
+      "t_end": "57",
+      "t_moved": false,
+      "t_movement": 0,
+      "t_start": "57"
     }
   ],
   "worked_reports": [

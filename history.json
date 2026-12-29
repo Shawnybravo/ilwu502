@@ -112314,6 +112314,47 @@
       "t_moved": false,
       "t_movement": 0,
       "t_start": "57"
+    },
+    {
+      "any_movement": false,
+      "boundary_change_detected": false,
+      "coverage_confident": true,
+      "date": "2026-12-29",
+      "end_gap_minutes": 4.6,
+      "h_end": "95",
+      "h_moved": false,
+      "h_movement": 0,
+      "h_start": "95",
+      "key": "2026-12-29|8 AM",
+      "last_observed_at": "2026-12-29T15:10:26.591393-07:00",
+      "shift": "8 AM",
+      "shift_breakdown": {
+        "auto_dr": 0,
+        "board_time": "December 29, 2026 @ 3:01 PM",
+        "container_ht": 1,
+        "container_lashers": 0,
+        "containers": 1,
+        "deltaport": 58,
+        "fsd": 0,
+        "gang_jobs": 0,
+        "rated": 58,
+        "ship_count": 6,
+        "ship_jobs": 38,
+        "ship_types": {
+          "AGRI": 1,
+          "CONT": 1,
+          "CONTAINER": 1,
+          "STEEL": 2,
+          "WHICH MEANS, YOU WILL BE CALLED BACK UNITL": 1
+        },
+        "total": 96
+      },
+      "start_delay_minutes": 0.5,
+      "started_observing_at": "2026-12-29T06:45:28.325949-07:00",
+      "t_end": "57",
+      "t_moved": false,
+      "t_movement": 0,
+      "t_start": "57"
     }
   ],
   "worked_reports": [

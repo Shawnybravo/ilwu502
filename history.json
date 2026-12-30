@@ -70620,6 +70620,29 @@
         "STEEL": 1
       },
       "total": 197
+    },
+    {
+      "auto_dr": 23,
+      "board_time": "December 30, 2026 @ 2:50 PM",
+      "captured_at": "2026-12-30T21:50:44.166006+00:00",
+      "container_ht": 2,
+      "container_lashers": 30,
+      "containers": 32,
+      "deltaport": 55,
+      "fsd": 43,
+      "gang_jobs": 27,
+      "rated": 98,
+      "ship_count": 7,
+      "ship_jobs": 72,
+      "ship_types": {
+        "AUTO": 1,
+        "CANS BOAT:IVERSON": 1,
+        "CONT": 1,
+        "CONTAINER": 2,
+        "LIQUID GEAR CHECK": 1,
+        "STEEL": 1
+      },
+      "total": 197
     }
   ],
   "board_8am": [
@@ -95483,6 +95506,25 @@
         "WHICH MEANS, YOU WILL BE CALLED BACK UNITL": 1
       },
       "total": 28
+    },
+    {
+      "auto_dr": 0,
+      "board_time": "December 30, 2026 @ 2:50 PM",
+      "captured_at": "2026-12-30T21:50:44.650170+00:00",
+      "container_ht": 0,
+      "container_lashers": 0,
+      "containers": 0,
+      "deltaport": 28,
+      "fsd": 2,
+      "gang_jobs": 0,
+      "rated": 30,
+      "ship_count": 3,
+      "ship_jobs": 0,
+      "ship_types": {
+        "STEEL": 2,
+        "WHICH MEANS, YOU WILL BE CALLED BACK UNITL": 1
+      },
+      "total": 30
     }
   ],
   "pin_moves": [

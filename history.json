@@ -35061,6 +35061,53 @@
           "status": 2
         }
       ]
+    },
+    {
+      "captured_at": "2026-12-30T18:20:28.359603+00:00",
+      "forecast": [
+        {
+          "date": "Tue Dec 29",
+          "day": "Tue",
+          "quantity": 26,
+          "status": 2
+        },
+        {
+          "date": "Wed Dec 30",
+          "day": "Wed",
+          "quantity": 37,
+          "status": 3
+        },
+        {
+          "date": "Thu Dec 31",
+          "day": "Thu",
+          "quantity": 20,
+          "status": 2
+        },
+        {
+          "date": "Fri Jan 01",
+          "day": "Fri",
+          "quantity": 0,
+          "status": 1
+        },
+        {
+          "date": "Sat Jan 02",
+          "day": "Sat",
+          "quantity": 28,
+          "status": 2
+        },
+        {
+          "date": "Sun Jan 03",
+          "day": "Sun",
+          "quantity": 32,
+          "status": 3
+        },
+        {
+          "date": "Mon Jan 04",
+          "day": "Mon",
+          "quantity": 16,
+          "status": 2
+        }
+      ]
     }
   ],
   "board_1am": [
@@ -70185,6 +70232,26 @@
         "STEEL": 1
       },
       "total": 8
+    },
+    {
+      "auto_dr": 23,
+      "board_time": "December 30, 2026 @ 11:16 AM",
+      "captured_at": "2026-12-30T18:20:27.718869+00:00",
+      "container_ht": 0,
+      "container_lashers": 0,
+      "containers": 0,
+      "deltaport": 0,
+      "fsd": 0,
+      "gang_jobs": 26,
+      "rated": 0,
+      "ship_count": 4,
+      "ship_jobs": 16,
+      "ship_types": {
+        "AUTO": 1,
+        "CONTAINER": 2,
+        "STEEL": 1
+      },
+      "total": 42
     }
   ],
   "board_8am": [

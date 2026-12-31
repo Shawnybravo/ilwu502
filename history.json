@@ -45480,6 +45480,25 @@
         "BULK": 1
       },
       "total": 3
+    },
+    {
+      "auto_dr": 0,
+      "board_time": "December 31, 2026 @ 11:23 AM",
+      "captured_at": "2026-12-31T18:25:25.441122+00:00",
+      "container_ht": 0,
+      "container_lashers": 0,
+      "containers": 0,
+      "deltaport": 16,
+      "fsd": 0,
+      "gang_jobs": 1,
+      "rated": 16,
+      "ship_count": 3,
+      "ship_jobs": 41,
+      "ship_types": {
+        "BULK": 1,
+        "CONT": 2
+      },
+      "total": 58
     }
   ],
   "board_430": [

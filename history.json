@@ -96613,6 +96613,26 @@
         "WHICH MEANS, YOU WILL BE CALLED BACK UNITL": 1
       },
       "total": 102
+    },
+    {
+      "auto_dr": 0,
+      "board_time": "December 31, 2026 @ 11:58 AM",
+      "captured_at": "2026-12-31T19:00:29.457343+00:00",
+      "container_ht": 0,
+      "container_lashers": 0,
+      "containers": 0,
+      "deltaport": 43,
+      "fsd": 65,
+      "gang_jobs": 0,
+      "rated": 108,
+      "ship_count": 5,
+      "ship_jobs": 59,
+      "ship_types": {
+        "BULK": 1,
+        "CONT": 3,
+        "WHICH MEANS, YOU WILL BE CALLED BACK UNITL": 1
+      },
+      "total": 167
     }
   ],
   "pin_moves": [

@@ -70823,6 +70823,28 @@
         "STEEL": 1
       },
       "total": 1
+    },
+    {
+      "auto_dr": 0,
+      "board_time": "December 31, 2026 @ 7:18 AM",
+      "captured_at": "2026-12-31T14:20:29.895718+00:00",
+      "container_ht": 0,
+      "container_lashers": 0,
+      "containers": 0,
+      "deltaport": 0,
+      "fsd": 0,
+      "gang_jobs": 1,
+      "rated": 0,
+      "ship_count": 5,
+      "ship_jobs": 0,
+      "ship_types": {
+        "CANS BOAT:": 1,
+        "CONT": 1,
+        "CONTAINER": 1,
+        "LIQUID": 1,
+        "STEEL": 1
+      },
+      "total": 1
     }
   ],
   "board_8am": [
@@ -95872,6 +95894,27 @@
         "WHICH MEANS, YOU WILL BE CALLED BACK UNITL": 1
       },
       "total": 61
+    },
+    {
+      "auto_dr": 0,
+      "board_time": "December 31, 2026 @ 7:17 AM",
+      "captured_at": "2026-12-31T14:20:30.590241+00:00",
+      "container_ht": 0,
+      "container_lashers": 0,
+      "containers": 0,
+      "deltaport": 28,
+      "fsd": 0,
+      "gang_jobs": 0,
+      "rated": 28,
+      "ship_count": 5,
+      "ship_jobs": 20,
+      "ship_types": {
+        "BULK": 1,
+        "CONT BOATMAN :CUMISKEY": 1,
+        "STEEL": 2,
+        "WHICH MEANS, YOU WILL BE CALLED BACK UNITL": 1
+      },
+      "total": 48
     }
   ],
   "pin_moves": [

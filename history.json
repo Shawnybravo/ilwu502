@@ -71070,6 +71070,25 @@
         "LIQUID": 1
       },
       "total": 3
+    },
+    {
+      "auto_dr": 0,
+      "board_time": "December 31, 2026 @ 9:57 AM",
+      "captured_at": "2026-12-31T17:00:29.637453+00:00",
+      "container_ht": 0,
+      "container_lashers": 0,
+      "containers": 0,
+      "deltaport": 0,
+      "fsd": 0,
+      "gang_jobs": 34,
+      "rated": 0,
+      "ship_count": 2,
+      "ship_jobs": 2,
+      "ship_types": {
+        "BULK": 1,
+        "LIQUID": 1
+      },
+      "total": 36
     }
   ],
   "board_8am": [
@@ -96203,6 +96222,25 @@
         "WHICH MEANS, YOU WILL BE CALLED BACK UNITL": 1
       },
       "total": 30
+    },
+    {
+      "auto_dr": 0,
+      "board_time": "December 31, 2026 @ 9:59 AM",
+      "captured_at": "2026-12-31T17:00:30.237977+00:00",
+      "container_ht": 0,
+      "container_lashers": 0,
+      "containers": 0,
+      "deltaport": 0,
+      "fsd": 0,
+      "gang_jobs": 0,
+      "rated": 0,
+      "ship_count": 2,
+      "ship_jobs": 2,
+      "ship_types": {
+        "BULK": 1,
+        "WHICH MEANS, YOU WILL BE CALLED BACK UNITL": 1
+      },
+      "total": 2
     }
   ],
   "pin_moves": [

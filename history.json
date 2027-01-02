@@ -71864,6 +71864,25 @@
         "BULK": 1
       },
       "total": 108
+    },
+    {
+      "auto_dr": 0,
+      "board_time": "January 2, 2027 @ 11:47 AM",
+      "captured_at": "2027-01-02T18:50:29.807839+00:00",
+      "container_ht": 0,
+      "container_lashers": 0,
+      "containers": 0,
+      "deltaport": 106,
+      "fsd": 2,
+      "gang_jobs": 0,
+      "rated": 108,
+      "ship_count": 4,
+      "ship_jobs": 58,
+      "ship_types": {
+        "BULK": 1,
+        "CONT": 3
+      },
+      "total": 166
     }
   ],
   "board_8am": [

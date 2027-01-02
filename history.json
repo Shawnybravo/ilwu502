@@ -72099,6 +72099,27 @@
         "STEEL": 1
       },
       "total": 273
+    },
+    {
+      "auto_dr": 0,
+      "board_time": "January 2, 2027 @ 12:30 PM",
+      "captured_at": "2027-01-02T19:35:23.254599+00:00",
+      "container_ht": 0,
+      "container_lashers": 0,
+      "containers": 0,
+      "deltaport": 107,
+      "fsd": 68,
+      "gang_jobs": 0,
+      "rated": 175,
+      "ship_count": 7,
+      "ship_jobs": 99,
+      "ship_types": {
+        "AGRI": 1,
+        "CONT": 4,
+        "CONT BOATMAN : NORUM": 1,
+        "STEEL": 1
+      },
+      "total": 274
     }
   ],
   "board_8am": [

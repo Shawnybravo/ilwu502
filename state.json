@@ -5,14 +5,14 @@
     "h_last": "50",
     "h_start": "28",
     "key": "2027-01-02|8 AM",
-    "last_observed_at": "2027-01-02T11:55:23.970550-07:00",
+    "last_observed_at": "2027-01-02T12:00:27.283611-07:00",
     "shift": "8 AM",
     "start_delay_minutes": 0.4,
     "started_observing_at": "2027-01-02T06:45:22.797604-07:00",
     "t_last": "119",
     "t_start": "7"
   },
-  "bcmea_last_success": "2027-01-02T18:55:23.973845+00:00",
+  "bcmea_last_success": "2027-01-02T19:00:27.286632+00:00",
   "bcmea_nw_forecast": [
     {
       "date": "Fri Jan 01",
@@ -23,37 +23,37 @@
     {
       "date": "Sat Jan 02",
       "day": "Sat",
-      "quantity": 39,
+      "quantity": 40,
       "status": 3
     },
     {
       "date": "Sun Jan 03",
       "day": "Sun",
-      "quantity": 39,
+      "quantity": 38,
       "status": 3
     },
     {
       "date": "Mon Jan 04",
       "day": "Mon",
-      "quantity": 37,
+      "quantity": 35,
       "status": 3
     },
     {
       "date": "Tue Jan 05",
       "day": "Tue",
-      "quantity": 35,
+      "quantity": 36,
       "status": 3
     },
     {
       "date": "Wed Jan 06",
       "day": "Wed",
-      "quantity": 23,
+      "quantity": 28,
       "status": 2
     },
     {
       "date": "Thu Jan 07",
       "day": "Thu",
-      "quantity": 17,
+      "quantity": 21,
       "status": 2
     }
   ],
@@ -63,7 +63,7 @@
   "board_1am_container_total": 0,
   "board_1am_dp_total": 20,
   "board_1am_fsd_total": 0,
-  "board_1am_last_success": "2027-01-02T18:55:23.972900+00:00",
+  "board_1am_last_success": "2027-01-02T19:00:27.285772+00:00",
   "board_1am_modified": "January 2, 2027 @ 11:52 AM",
   "board_1am_rated_total": 20,
   "board_1am_ship_count": 4,
@@ -83,7 +83,7 @@
   "board_430_container_total": 0,
   "board_430_dp_total": 106,
   "board_430_fsd_total": 2,
-  "board_430_last_success": "2027-01-02T18:55:23.970606+00:00",
+  "board_430_last_success": "2027-01-02T19:00:27.283655+00:00",
   "board_430_modified": "January 2, 2027 @ 11:47 AM",
   "board_430_rated_total": 108,
   "board_430_ship_count": 4,
@@ -98,7 +98,7 @@
   "board_8am_container_total": 0,
   "board_8am_dp_total": 0,
   "board_8am_fsd_total": 1,
-  "board_8am_last_success": "2027-01-02T18:55:23.970628+00:00",
+  "board_8am_last_success": "2027-01-02T19:00:27.283675+00:00",
   "board_8am_modified": "January 2, 2027 @ 11:34 AM",
   "board_8am_rated_total": 1,
   "board_8am_ship_count": 10,
@@ -113,14 +113,14 @@
   },
   "board_8am_total": 1,
   "h_board": "50",
-  "h_last_success": "2027-01-02T18:55:23.970550+00:00",
+  "h_last_success": "2027-01-02T19:00:27.283611+00:00",
   "h_modified": "January 2, 2027 @ 9:38 AM",
   "last_daily_status": "2027-01-01",
   "last_morning_briefing": "2027-01-02",
   "last_weekly_report": "2026-W52",
-  "pins_last_success": "2027-01-02T18:55:23.970550+00:00",
+  "pins_last_success": "2027-01-02T19:00:27.283611+00:00",
   "t_board": "119",
-  "t_last_success": "2027-01-02T18:55:23.970550+00:00",
+  "t_last_success": "2027-01-02T19:00:27.283611+00:00",
   "t_modified": "January 2, 2027 @ 9:38 AM",
   "telegram_update_id": 869464972
 }

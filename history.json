@@ -46032,6 +46032,26 @@
         "STEEL": 1
       },
       "total": 0
+    },
+    {
+      "auto_dr": 0,
+      "board_time": "January 2, 2027 @ 11:52 AM",
+      "captured_at": "2027-01-02T18:55:23.972900+00:00",
+      "container_ht": 0,
+      "container_lashers": 0,
+      "containers": 0,
+      "deltaport": 20,
+      "fsd": 0,
+      "gang_jobs": 0,
+      "rated": 20,
+      "ship_count": 4,
+      "ship_jobs": 50,
+      "ship_types": {
+        "CONT": 2,
+        "CONT BOATMAN : CUMISKEY": 1,
+        "STEEL": 1
+      },
+      "total": 70
     }
   ],
   "board_430": [
